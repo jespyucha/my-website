@@ -1,7 +1,7 @@
 {
   "index": "Nasdaq-100",
-  "as_of": "2026-12-22",
-  "generated_at": "2026-12-24T01:39:39+00:00",
+  "as_of": "2026-12-23",
+  "generated_at": "2026-12-25T01:30:35+00:00",
   "windows": [
     "WTD",
     "1W",
@@ -16,580 +16,580 @@
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "last": 341.54,
+      "last": 342.43,
       "changes": {
-        "WTD": 1.12,
-        "1W": 4.23,
-        "MTD": -3.52,
-        "1M": -0.3,
-        "1Q": 0.6,
-        "YTD": 26.07,
-        "1Y": 26.48
+        "WTD": 1.38,
+        "1W": 4.86,
+        "MTD": -3.27,
+        "1M": -1.91,
+        "1Q": 1.68,
+        "YTD": 26.4,
+        "1Y": 26.16
       },
-      "vol_ratio": 0.69,
-      "pct_from_high": -4.74,
-      "pct_from_low": 38.93
+      "vol_ratio": 0.53,
+      "pct_from_high": -4.49,
+      "pct_from_low": 39.29
     },
     {
       "ticker": "ABNB",
       "name": "Airbnb",
-      "last": 184.61,
+      "last": 183.6,
       "changes": {
-        "WTD": 0.13,
-        "1W": 2.49,
-        "MTD": 3.65,
-        "1M": 8.36,
-        "1Q": 14.09,
-        "YTD": 36.02,
-        "1Y": 34.8
+        "WTD": -0.42,
+        "1W": 0.76,
+        "MTD": 3.08,
+        "1M": 5.54,
+        "1Q": 22.74,
+        "YTD": 35.28,
+        "1Y": 34.52
       },
-      "vol_ratio": 0.64,
-      "pct_from_high": -3.09,
-      "pct_from_low": 59.2
+      "vol_ratio": 0.49,
+      "pct_from_high": -3.62,
+      "pct_from_low": 58.33
     },
     {
       "ticker": "ADBE",
       "name": "Adobe",
-      "last": 205.89,
+      "last": 205.06,
       "changes": {
-        "WTD": 0.39,
-        "1W": 3.92,
-        "MTD": -9.07,
-        "1M": -5.43,
-        "1Q": -13.58,
-        "YTD": -41.17,
-        "1Y": -42.41
+        "WTD": -0.01,
+        "1W": 1.88,
+        "MTD": -9.44,
+        "1M": -8.45,
+        "1Q": -14.8,
+        "YTD": -41.41,
+        "1Y": -41.81
       },
-      "vol_ratio": 0.64,
-      "pct_from_high": -42.41,
-      "pct_from_low": 6.45
+      "vol_ratio": 0.55,
+      "pct_from_high": -42.04,
+      "pct_from_low": 6.02
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices",
-      "last": 356.59,
+      "last": 362.62,
       "changes": {
-        "WTD": -2.88,
-        "1W": 10.33,
-        "MTD": 1.95,
-        "1M": 3.41,
-        "1Q": -8.37,
-        "YTD": 33.08,
-        "1Y": 30.85
+        "WTD": -1.23,
+        "1W": 6.89,
+        "MTD": 3.67,
+        "1M": -3.96,
+        "1Q": -5.57,
+        "YTD": 35.33,
+        "1Y": 32.63
       },
-      "vol_ratio": 0.6,
-      "pct_from_high": -19.46,
-      "pct_from_low": 33.08
+      "vol_ratio": 0.38,
+      "pct_from_high": -18.09,
+      "pct_from_low": 35.33
     },
     {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
-      "last": 312.36,
+      "last": 312.5,
       "changes": {
-        "WTD": 0.43,
-        "1W": 3.87,
-        "MTD": -0.29,
-        "1M": 4.16,
-        "1Q": 16.54,
-        "YTD": 24.9,
-        "1Y": 23.7
+        "WTD": 0.48,
+        "1W": 2.5,
+        "MTD": -0.24,
+        "1M": 4.06,
+        "1Q": 19.23,
+        "YTD": 24.96,
+        "1Y": 25.07
       },
-      "vol_ratio": 0.91,
-      "pct_from_high": -2.37,
-      "pct_from_low": 68.79
+      "vol_ratio": 0.82,
+      "pct_from_high": -2.33,
+      "pct_from_low": 68.87
     },
     {
       "ticker": "ADSK",
       "name": "Autodesk",
-      "last": 220.12,
+      "last": 215.8,
       "changes": {
-        "WTD": -1.19,
-        "1W": 1.49,
-        "MTD": -8.88,
-        "1M": -9.96,
-        "1Q": 0.23,
-        "YTD": -25.64,
-        "1Y": -26.74
+        "WTD": -3.12,
+        "1W": -0.47,
+        "MTD": -10.66,
+        "1M": -15.48,
+        "1Q": -0.62,
+        "YTD": -27.1,
+        "1Y": -27.48
       },
-      "vol_ratio": 1.05,
-      "pct_from_high": -26.93,
-      "pct_from_low": 17.26
+      "vol_ratio": 0.52,
+      "pct_from_high": -28.36,
+      "pct_from_low": 14.96
     },
     {
       "ticker": "AEP",
       "name": "American Electric Power",
-      "last": 124.81,
+      "last": 125.46,
       "changes": {
-        "WTD": 0.65,
-        "1W": 3.13,
-        "MTD": -1.74,
-        "1M": -0.26,
-        "1Q": 4.57,
-        "YTD": 11.57,
-        "1Y": 12.24
+        "WTD": 1.18,
+        "1W": 3.23,
+        "MTD": -1.23,
+        "1M": -1.36,
+        "1Q": 6.77,
+        "YTD": 12.15,
+        "1Y": 12.3
       },
-      "vol_ratio": 0.97,
-      "pct_from_high": -8.63,
-      "pct_from_low": 13.15
+      "vol_ratio": 0.98,
+      "pct_from_high": -8.16,
+      "pct_from_low": 13.74
     },
     {
       "ticker": "AMAT",
       "name": "Applied Materials",
-      "last": 299.95,
+      "last": 302.12,
       "changes": {
-        "WTD": -8.62,
-        "1W": 3.38,
-        "MTD": -9.55,
-        "1M": -0.89,
-        "1Q": -36.42,
-        "YTD": 17.31,
-        "1Y": 16.39
+        "WTD": -7.96,
+        "1W": -0.91,
+        "MTD": -8.9,
+        "1M": -12.9,
+        "1Q": -36.22,
+        "YTD": 18.16,
+        "1Y": 16.69
       },
-      "vol_ratio": 0.83,
-      "pct_from_high": -58.41,
-      "pct_from_low": 17.31
+      "vol_ratio": 0.7,
+      "pct_from_high": -58.11,
+      "pct_from_low": 18.16
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "last": 475.64,
+      "last": 487.62,
       "changes": {
-        "WTD": -7.25,
-        "1W": 14.39,
-        "MTD": 11.19,
-        "1M": 12.08,
-        "1Q": -23.75,
-        "YTD": 122.1,
-        "1Y": 121.28
+        "WTD": -4.92,
+        "1W": 7.3,
+        "MTD": 13.99,
+        "1M": 7.53,
+        "1Q": -20.66,
+        "YTD": 127.69,
+        "1Y": 126.91
       },
-      "vol_ratio": 0.83,
-      "pct_from_high": -26.76,
-      "pct_from_low": 149.09
+      "vol_ratio": 0.55,
+      "pct_from_high": -24.91,
+      "pct_from_low": 155.37
     },
     {
       "ticker": "AMGN",
       "name": "Amgen",
-      "last": 466.96,
+      "last": 473.88,
       "changes": {
-        "WTD": -1.8,
-        "1W": 0.62,
-        "MTD": 0.09,
-        "1M": 7.19,
-        "1Q": 14.48,
-        "YTD": 46.43,
-        "1Y": 44.62
+        "WTD": -0.35,
+        "1W": 1.49,
+        "MTD": 1.58,
+        "1M": 5.53,
+        "1Q": 17.37,
+        "YTD": 48.6,
+        "1Y": 46.72
       },
-      "vol_ratio": 0.51,
-      "pct_from_high": -3.79,
-      "pct_from_low": 49.43
+      "vol_ratio": 0.63,
+      "pct_from_high": -2.36,
+      "pct_from_low": 51.65
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "last": 272.83,
+      "last": 273.24,
       "changes": {
-        "WTD": 3.2,
-        "1W": 8.75,
-        "MTD": 5.45,
-        "1M": 10.54,
-        "1Q": 7.0,
-        "YTD": 18.2,
-        "1Y": 19.44
+        "WTD": 3.35,
+        "1W": 9.17,
+        "MTD": 5.6,
+        "1M": 6.99,
+        "1Q": 9.62,
+        "YTD": 18.38,
+        "1Y": 17.7
       },
-      "vol_ratio": 0.92,
-      "pct_from_high": -3.94,
-      "pct_from_low": 37.25
+      "vol_ratio": 0.53,
+      "pct_from_high": -3.8,
+      "pct_from_low": 37.45
     },
     {
       "ticker": "APP",
       "name": "AppLovin",
-      "last": 497.6,
+      "last": 496.49,
       "changes": {
-        "WTD": 1.2,
-        "1W": 15.04,
-        "MTD": 21.69,
-        "1M": 42.87,
-        "1Q": 51.37,
-        "YTD": -26.15,
-        "1Y": -32.17
+        "WTD": 0.97,
+        "1W": 10.77,
+        "MTD": 21.42,
+        "1M": 32.78,
+        "1Q": 57.49,
+        "YTD": -26.32,
+        "1Y": -31.84
       },
-      "vol_ratio": 0.83,
-      "pct_from_high": -32.17,
-      "pct_from_low": 117.77
+      "vol_ratio": 0.69,
+      "pct_from_high": -31.84,
+      "pct_from_low": 117.28
     },
     {
       "ticker": "ARM",
       "name": "Arm Holdings",
-      "last": 187.13,
+      "last": 187.6,
       "changes": {
-        "WTD": -4.16,
-        "1W": 19.62,
-        "MTD": 9.23,
-        "1M": 22.95,
-        "1Q": -43.84,
-        "YTD": 71.19,
-        "1Y": 65.18
+        "WTD": -3.92,
+        "1W": 9.84,
+        "MTD": 9.5,
+        "1M": 6.19,
+        "1Q": -43.59,
+        "YTD": 71.62,
+        "1Y": 67.47
       },
-      "vol_ratio": 0.9,
-      "pct_from_high": -57.42,
-      "pct_from_low": 78.99
+      "vol_ratio": 0.62,
+      "pct_from_high": -57.31,
+      "pct_from_low": 79.44
     },
     {
       "ticker": "ASML",
       "name": "ASML Holding",
-      "last": 1350.0,
+      "last": 1365.01,
       "changes": {
-        "WTD": -5.89,
-        "1W": 6.13,
-        "MTD": 2.57,
-        "1M": 6.62,
-        "1Q": -22.66,
-        "YTD": 26.96,
-        "1Y": 28.51
+        "WTD": -4.84,
+        "1W": 2.67,
+        "MTD": 3.71,
+        "1M": -1.36,
+        "1Q": -21.66,
+        "YTD": 28.37,
+        "1Y": 29.34
       },
-      "vol_ratio": 0.84,
-      "pct_from_high": -31.96,
-      "pct_from_low": 28.51
+      "vol_ratio": 0.67,
+      "pct_from_high": -31.21,
+      "pct_from_low": 29.34
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "last": 388.94,
+      "last": 399.65,
       "changes": {
-        "WTD": -0.36,
-        "1W": 11.35,
-        "MTD": 20.15,
-        "1M": 28.0,
-        "1Q": 6.89,
-        "YTD": 13.21,
-        "1Y": 14.75
+        "WTD": 2.39,
+        "1W": 11.01,
+        "MTD": 23.46,
+        "1M": 27.69,
+        "1Q": 12.79,
+        "YTD": 16.32,
+        "1Y": 15.25
       },
-      "vol_ratio": 0.71,
-      "pct_from_high": -18.81,
-      "pct_from_low": 33.66
+      "vol_ratio": 0.51,
+      "pct_from_high": -16.57,
+      "pct_from_low": 37.34
     },
     {
       "ticker": "AZN",
       "name": "AstraZeneca",
-      "last": 175.61,
+      "last": 176.67,
       "changes": {
-        "WTD": 1.33,
-        "1W": -0.96,
-        "MTD": -3.58,
-        "1M": 0.72,
-        "1Q": 4.3,
-        "YTD": -3.49,
-        "1Y": -3.09
+        "WTD": 1.94,
+        "1W": 1.78,
+        "MTD": -3.0,
+        "1M": -0.2,
+        "1Q": 8.17,
+        "YTD": -2.91,
+        "1Y": -3.13
       },
-      "vol_ratio": 0.88,
-      "pct_from_high": -15.82,
-      "pct_from_low": 12.85
+      "vol_ratio": 0.53,
+      "pct_from_high": -15.31,
+      "pct_from_low": 13.53
     },
     {
       "ticker": "BKNG",
       "name": "Booking Holdings",
-      "last": 152.83,
+      "last": 151.22,
       "changes": {
-        "WTD": -0.25,
-        "1W": 4.31,
-        "MTD": 2.24,
-        "1M": 5.76,
-        "1Q": -6.68,
-        "YTD": -27.94,
-        "1Y": -28.63
+        "WTD": -1.31,
+        "1W": 3.51,
+        "MTD": 1.16,
+        "1M": 4.62,
+        "1Q": -2.73,
+        "YTD": -28.7,
+        "1Y": -29.8
       },
-      "vol_ratio": 0.49,
-      "pct_from_high": -29.73,
-      "pct_from_low": 5.76
+      "vol_ratio": 0.59,
+      "pct_from_high": -30.47,
+      "pct_from_low": 4.64
     },
     {
       "ticker": "BKR",
       "name": "Baker Hughes",
-      "last": 47.75,
+      "last": 48.28,
       "changes": {
-        "WTD": 1.17,
-        "1W": 9.47,
-        "MTD": -0.29,
-        "1M": 6.56,
-        "1Q": -16.21,
-        "YTD": 6.49,
-        "1Y": 6.45
+        "WTD": 2.29,
+        "1W": 8.76,
+        "MTD": 0.81,
+        "1M": 4.87,
+        "1Q": -16.4,
+        "YTD": 7.68,
+        "1Y": 8.51
       },
-      "vol_ratio": 0.96,
-      "pct_from_high": -30.65,
-      "pct_from_low": 9.47
+      "vol_ratio": 0.58,
+      "pct_from_high": -29.88,
+      "pct_from_low": 10.68
     },
     {
       "ticker": "CDNS",
       "name": "Cadence Design Systems",
-      "last": 277.71,
+      "last": 278.68,
       "changes": {
-        "WTD": -14.37,
-        "1W": -8.12,
-        "MTD": -9.52,
-        "1M": -1.37,
-        "1Q": -8.33,
-        "YTD": -11.16,
-        "1Y": -12.55
+        "WTD": -14.08,
+        "1W": -9.29,
+        "MTD": -9.2,
+        "1M": -8.37,
+        "1Q": -9.84,
+        "YTD": -10.85,
+        "1Y": -12.07
       },
-      "vol_ratio": 1.63,
-      "pct_from_high": -33.31,
-      "pct_from_low": 4.54
+      "vol_ratio": 0.95,
+      "pct_from_high": -33.07,
+      "pct_from_low": 4.9
     },
     {
       "ticker": "CDW",
       "name": "CDW Corp",
-      "last": 183.18,
+      "last": 184.87,
       "changes": {
-        "WTD": -1.57,
-        "1W": 7.54,
-        "MTD": 7.71,
-        "1M": 13.7,
-        "1Q": 24.77,
-        "YTD": 37.19,
-        "1Y": 33.94
+        "WTD": -0.66,
+        "1W": 6.36,
+        "MTD": 8.7,
+        "1M": 9.16,
+        "1Q": 27.01,
+        "YTD": 38.46,
+        "1Y": 36.51
       },
-      "vol_ratio": 0.53,
-      "pct_from_high": -1.57,
-      "pct_from_low": 87.23
+      "vol_ratio": 0.45,
+      "pct_from_high": -0.66,
+      "pct_from_low": 88.95
     },
     {
       "ticker": "CEG",
       "name": "Constellation Energy",
-      "last": 279.81,
+      "last": 281.66,
       "changes": {
-        "WTD": 2.24,
-        "1W": 15.49,
-        "MTD": 16.73,
-        "1M": 17.86,
-        "1Q": 6.37,
-        "YTD": -20.32,
-        "1Y": -21.33
+        "WTD": 2.92,
+        "1W": 11.77,
+        "MTD": 17.51,
+        "1M": 11.89,
+        "1Q": 6.9,
+        "YTD": -19.79,
+        "1Y": -21.58
       },
-      "vol_ratio": 0.65,
-      "pct_from_high": -23.15,
-      "pct_from_low": 23.85
+      "vol_ratio": 0.57,
+      "pct_from_high": -22.64,
+      "pct_from_low": 24.67
     },
     {
       "ticker": "CHTR",
       "name": "Charter Communications",
-      "last": 175.69,
+      "last": 179.18,
       "changes": {
-        "WTD": -4.47,
-        "1W": 1.28,
-        "MTD": 16.95,
-        "1M": 36.48,
-        "1Q": 49.83,
-        "YTD": -15.84,
-        "1Y": -14.72
+        "WTD": -2.57,
+        "1W": 3.96,
+        "MTD": 19.27,
+        "1M": 40.07,
+        "1Q": 53.66,
+        "YTD": -14.17,
+        "1Y": -12.71
       },
-      "vol_ratio": 0.44,
-      "pct_from_high": -29.21,
-      "pct_from_low": 71.94
+      "vol_ratio": 0.43,
+      "pct_from_high": -27.81,
+      "pct_from_low": 75.36
     },
     {
       "ticker": "CMCSA",
       "name": "Comcast",
-      "last": 26.93,
+      "last": 27.1,
       "changes": {
-        "WTD": 1.16,
-        "1W": 4.42,
-        "MTD": 5.2,
-        "1M": 8.15,
-        "1Q": 21.98,
-        "YTD": 1.28,
-        "1Y": 3.46
+        "WTD": 1.8,
+        "1W": 5.9,
+        "MTD": 5.86,
+        "1M": 9.63,
+        "1Q": 22.05,
+        "YTD": 1.92,
+        "1Y": 3.69
       },
-      "vol_ratio": 0.77,
-      "pct_from_high": -13.66,
-      "pct_from_low": 30.35
+      "vol_ratio": 0.61,
+      "pct_from_high": -13.11,
+      "pct_from_low": 31.17
     },
     {
       "ticker": "COST",
       "name": "Costco Wholesale",
-      "last": 1047.7,
+      "last": 1046.57,
       "changes": {
-        "WTD": 0.64,
-        "1W": 3.55,
-        "MTD": -2.97,
-        "1M": -2.27,
-        "1Q": 19.94,
-        "YTD": 25.64,
-        "1Y": 27.47
+        "WTD": 0.53,
+        "1W": 3.26,
+        "MTD": -3.07,
+        "1M": -2.0,
+        "1Q": 19.11,
+        "YTD": 25.51,
+        "1Y": 26.62
       },
-      "vol_ratio": 0.74,
-      "pct_from_high": -5.19,
-      "pct_from_low": 27.47
+      "vol_ratio": 0.52,
+      "pct_from_high": -5.29,
+      "pct_from_low": 26.66
     },
     {
       "ticker": "CPRT",
       "name": "Copart",
-      "last": 33.58,
+      "last": 33.83,
       "changes": {
-        "WTD": 3.93,
-        "1W": 2.6,
-        "MTD": 5.1,
-        "1M": 8.01,
-        "1Q": 16.6,
-        "YTD": -14.23,
-        "1Y": -14.68
+        "WTD": 4.7,
+        "1W": 3.01,
+        "MTD": 5.88,
+        "1M": 6.99,
+        "1Q": 17.18,
+        "YTD": -13.59,
+        "1Y": -13.59
       },
-      "vol_ratio": 1.12,
-      "pct_from_high": -19.16,
-      "pct_from_low": 27.83
+      "vol_ratio": 0.76,
+      "pct_from_high": -18.56,
+      "pct_from_low": 28.78
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "last": 253.46,
+      "last": 257.07,
       "changes": {
-        "WTD": -0.66,
-        "1W": 9.37,
-        "MTD": 7.75,
-        "1M": 10.47,
-        "1Q": 1.36,
-        "YTD": 116.28,
-        "1Y": 109.84
+        "WTD": 0.76,
+        "1W": 9.33,
+        "MTD": 9.28,
+        "1M": 23.02,
+        "1Q": -2.06,
+        "YTD": 119.36,
+        "1Y": 114.74
       },
-      "vol_ratio": 0.49,
-      "pct_from_high": -9.11,
-      "pct_from_low": 189.46
+      "vol_ratio": 0.45,
+      "pct_from_high": -7.81,
+      "pct_from_low": 193.58
     },
     {
       "ticker": "CSCO",
       "name": "Cisco Systems",
-      "last": 130.62,
+      "last": 131.09,
       "changes": {
-        "WTD": -0.27,
-        "1W": 10.28,
-        "MTD": 33.11,
-        "1M": 44.11,
-        "1Q": 23.19,
-        "YTD": 72.71,
-        "1Y": 70.32
+        "WTD": 0.09,
+        "1W": 9.11,
+        "MTD": 33.59,
+        "1M": 35.42,
+        "1Q": 23.65,
+        "YTD": 73.33,
+        "1Y": 71.13
       },
-      "vol_ratio": 0.9,
-      "pct_from_high": -0.67,
-      "pct_from_low": 80.41
+      "vol_ratio": 1.41,
+      "pct_from_high": -0.31,
+      "pct_from_low": 81.06
     },
     {
       "ticker": "CSGP",
       "name": "CoStar Group",
-      "last": 32.15,
+      "last": 31.36,
       "changes": {
-        "WTD": 5.55,
-        "1W": 6.85,
-        "MTD": -3.57,
-        "1M": 8.58,
-        "1Q": 11.75,
-        "YTD": -52.19,
-        "1Y": -51.73
+        "WTD": 2.95,
+        "1W": 5.09,
+        "MTD": -5.94,
+        "1M": 3.84,
+        "1Q": 10.97,
+        "YTD": -53.36,
+        "1Y": -52.94
       },
-      "vol_ratio": 0.85,
-      "pct_from_high": -52.62,
-      "pct_from_low": 19.29
+      "vol_ratio": 0.74,
+      "pct_from_high": -53.79,
+      "pct_from_low": 16.36
     },
     {
       "ticker": "CSX",
       "name": "CSX Corp",
-      "last": 48.46,
+      "last": 49.09,
       "changes": {
-        "WTD": 0.69,
-        "1W": 3.08,
-        "MTD": -5.46,
-        "1M": -1.03,
-        "1Q": 4.3,
-        "YTD": 35.27,
-        "1Y": 34.2
+        "WTD": 1.99,
+        "1W": 4.85,
+        "MTD": -4.23,
+        "1M": -1.28,
+        "1Q": 4.31,
+        "YTD": 37.03,
+        "1Y": 35.76
       },
-      "vol_ratio": 0.72,
-      "pct_from_high": -8.46,
-      "pct_from_low": 39.9
+      "vol_ratio": 0.58,
+      "pct_from_high": -7.27,
+      "pct_from_low": 41.72
     },
     {
       "ticker": "CTAS",
       "name": "Cintas",
-      "last": 224.3,
+      "last": 225.12,
       "changes": {
-        "WTD": -0.08,
-        "1W": 3.59,
-        "MTD": -0.66,
-        "1M": 1.95,
-        "1Q": 13.09,
-        "YTD": 20.45,
-        "1Y": 17.99
+        "WTD": 0.28,
+        "1W": 3.46,
+        "MTD": -0.3,
+        "1M": 0.64,
+        "1Q": 17.54,
+        "YTD": 20.89,
+        "1Y": 19.25
       },
-      "vol_ratio": 0.57,
-      "pct_from_high": -1.87,
-      "pct_from_low": 38.19
+      "vol_ratio": 0.48,
+      "pct_from_high": -1.51,
+      "pct_from_low": 38.7
     },
     {
       "ticker": "CTSH",
       "name": "Cognizant",
-      "last": 60.05,
+      "last": 59.72,
       "changes": {
-        "WTD": 0.57,
-        "1W": 1.42,
-        "MTD": -5.27,
-        "1M": 3.43,
-        "1Q": 2.87,
-        "YTD": -25.96,
-        "1Y": -27.88
+        "WTD": 0.02,
+        "1W": 3.5,
+        "MTD": -5.79,
+        "1M": 1.96,
+        "1Q": 1.51,
+        "YTD": -26.36,
+        "1Y": -28.25
       },
-      "vol_ratio": 0.7,
-      "pct_from_high": -29.12,
-      "pct_from_low": 56.77
+      "vol_ratio": 0.97,
+      "pct_from_high": -29.51,
+      "pct_from_low": 55.91
     },
     {
       "ticker": "DASH",
       "name": "DoorDash",
-      "last": 174.89,
+      "last": 174.54,
       "changes": {
-        "WTD": 1.88,
-        "1W": 4.18,
-        "MTD": 4.03,
-        "1M": 14.61,
-        "1Q": -9.01,
-        "YTD": -22.78,
-        "1Y": -25.54
+        "WTD": 1.67,
+        "1W": 5.11,
+        "MTD": 3.82,
+        "1M": 8.17,
+        "1Q": -7.78,
+        "YTD": -22.93,
+        "1Y": -24.99
       },
-      "vol_ratio": 0.58,
-      "pct_from_high": -26.18,
-      "pct_from_low": 19.3
+      "vol_ratio": 0.43,
+      "pct_from_high": -26.33,
+      "pct_from_low": 19.06
     },
     {
       "ticker": "DDOG",
       "name": "Datadog",
-      "last": 196.45,
+      "last": 195.2,
       "changes": {
-        "WTD": -3.28,
-        "1W": 5.04,
-        "MTD": 14.98,
-        "1M": 24.83,
-        "1Q": -20.62,
-        "YTD": 44.46,
-        "1Y": 38.5
+        "WTD": -3.9,
+        "1W": 4.78,
+        "MTD": 14.25,
+        "1M": 15.49,
+        "1Q": -22.38,
+        "YTD": 43.54,
+        "1Y": 38.21
       },
-      "vol_ratio": 0.58,
-      "pct_from_high": -33.01,
-      "pct_from_low": 91.44
+      "vol_ratio": 0.35,
+      "pct_from_high": -33.44,
+      "pct_from_low": 90.23
     },
     {
       "ticker": "DXCM",
       "name": "DexCom",
-      "last": 80.34,
+      "last": 80.56,
       "changes": {
-        "WTD": 1.5,
-        "1W": 4.66,
-        "MTD": -2.63,
-        "1M": 1.29,
-        "1Q": -10.26,
-        "YTD": 21.05,
-        "1Y": 19.15
+        "WTD": 1.78,
+        "1W": 3.45,
+        "MTD": -2.36,
+        "1M": -2.26,
+        "1Q": -8.17,
+        "YTD": 21.38,
+        "1Y": 20.49
       },
-      "vol_ratio": 0.72,
-      "pct_from_high": -13.0,
-      "pct_from_low": 39.58
+      "vol_ratio": 0.33,
+      "pct_from_high": -12.76,
+      "pct_from_low": 39.96
     },
     {
       "ticker": "EA",
@@ -611,954 +611,954 @@
     {
       "ticker": "EXC",
       "name": "Exelon",
-      "last": 43.62,
+      "last": 43.69,
       "changes": {
-        "WTD": 0.44,
-        "1W": 1.92,
-        "MTD": -4.16,
-        "1M": -3.68,
-        "1Q": 5.31,
-        "YTD": 3.79,
-        "1Y": 3.88
+        "WTD": 0.6,
+        "1W": 2.1,
+        "MTD": -4.01,
+        "1M": -4.26,
+        "1Q": 8.36,
+        "YTD": 3.95,
+        "1Y": 4.26
       },
-      "vol_ratio": 0.69,
-      "pct_from_high": -10.8,
-      "pct_from_low": 9.5
+      "vol_ratio": 0.59,
+      "pct_from_high": -10.66,
+      "pct_from_low": 9.68
     },
     {
       "ticker": "FANG",
       "name": "Diamondback Energy",
-      "last": 173.05,
+      "last": 172.18,
       "changes": {
-        "WTD": 1.88,
-        "1W": 6.26,
-        "MTD": -5.38,
-        "1M": -1.54,
-        "1Q": -5.59,
-        "YTD": 17.85,
-        "1Y": 19.33
+        "WTD": 1.37,
+        "1W": 5.9,
+        "MTD": -5.85,
+        "1M": -0.59,
+        "1Q": -6.65,
+        "YTD": 17.26,
+        "1Y": 18.97
       },
-      "vol_ratio": 0.97,
-      "pct_from_high": -17.87,
-      "pct_from_low": 26.14
+      "vol_ratio": 0.65,
+      "pct_from_high": -18.28,
+      "pct_from_low": 25.5
     },
     {
       "ticker": "FAST",
       "name": "Fastenal",
-      "last": 51.22,
+      "last": 52.06,
       "changes": {
-        "WTD": -1.8,
-        "1W": -0.19,
-        "MTD": -3.1,
-        "1M": 1.21,
-        "1Q": 2.79,
-        "YTD": 30.39,
-        "1Y": 25.33
+        "WTD": -0.19,
+        "1W": 1.6,
+        "MTD": -1.51,
+        "1M": 0.0,
+        "1Q": 2.62,
+        "YTD": 32.53,
+        "1Y": 27.48
       },
-      "vol_ratio": 0.73,
-      "pct_from_high": -7.79,
-      "pct_from_low": 30.39
+      "vol_ratio": 0.69,
+      "pct_from_high": -6.28,
+      "pct_from_low": 32.53
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
-      "last": 196.73,
+      "last": 199.41,
       "changes": {
-        "WTD": 3.64,
-        "1W": 14.64,
-        "MTD": 36.22,
-        "1M": 57.94,
-        "1Q": 12.89,
-        "YTD": 147.74,
-        "1Y": 140.68
+        "WTD": 5.05,
+        "1W": 14.52,
+        "MTD": 38.08,
+        "1M": 52.11,
+        "1Q": 11.56,
+        "YTD": 151.11,
+        "1Y": 147.22
       },
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.51,
       "pct_from_high": 0.0,
-      "pct_from_low": 161.5
+      "pct_from_low": 165.07
     },
     {
       "ticker": "GEHC",
       "name": "GE HealthCare",
-      "last": 78.54,
+      "last": 79.06,
       "changes": {
-        "WTD": 0.8,
-        "1W": 3.45,
-        "MTD": -5.6,
-        "1M": -2.6,
-        "1Q": 18.58,
-        "YTD": -4.05,
-        "1Y": -6.25
+        "WTD": 1.46,
+        "1W": 2.44,
+        "MTD": -4.98,
+        "1M": -2.77,
+        "1Q": 19.69,
+        "YTD": -3.42,
+        "1Y": -4.92
       },
-      "vol_ratio": 0.72,
-      "pct_from_high": -10.73,
-      "pct_from_low": 32.18
+      "vol_ratio": 0.71,
+      "pct_from_high": -10.14,
+      "pct_from_low": 33.06
     },
     {
       "ticker": "GFS",
       "name": "GlobalFoundries",
-      "last": 37.72,
+      "last": 38.04,
       "changes": {
-        "WTD": -5.7,
-        "1W": 5.24,
-        "MTD": -0.8,
-        "1M": 6.4,
-        "1Q": -20.9,
-        "YTD": 8.78,
-        "1Y": 4.3
+        "WTD": -4.9,
+        "1W": 1.51,
+        "MTD": 0.04,
+        "1M": -2.04,
+        "1Q": -17.8,
+        "YTD": 9.7,
+        "1Y": 7.03
       },
-      "vol_ratio": 0.77,
-      "pct_from_high": -57.78,
-      "pct_from_low": 8.78
+      "vol_ratio": 0.83,
+      "pct_from_high": -57.42,
+      "pct_from_low": 9.7
     },
     {
       "ticker": "GILD",
       "name": "Gilead Sciences",
-      "last": 161.51,
+      "last": 161.97,
       "changes": {
-        "WTD": 3.16,
-        "1W": 4.58,
-        "MTD": -7.26,
-        "1M": -2.46,
-        "1Q": 6.34,
-        "YTD": 34.65,
-        "1Y": 33.11
+        "WTD": 3.46,
+        "1W": 4.34,
+        "MTD": -7.0,
+        "1M": -4.56,
+        "1Q": 7.56,
+        "YTD": 35.03,
+        "1Y": 32.39
       },
-      "vol_ratio": 1.18,
-      "pct_from_high": -8.94,
-      "pct_from_low": 39.7
+      "vol_ratio": 0.76,
+      "pct_from_high": -8.68,
+      "pct_from_low": 40.1
     },
     {
       "ticker": "GOOG",
       "name": "Alphabet (Class C)",
-      "last": 286.02,
+      "last": 285.5,
       "changes": {
-        "WTD": 2.66,
-        "1W": 10.47,
-        "MTD": -1.9,
-        "1M": 8.43,
-        "1Q": -17.61,
-        "YTD": -8.6,
-        "1Y": -7.88
+        "WTD": 2.47,
+        "1W": 8.99,
+        "MTD": -2.08,
+        "1M": 2.22,
+        "1Q": -14.7,
+        "YTD": -8.77,
+        "1Y": -9.31
       },
-      "vol_ratio": 0.54,
-      "pct_from_high": -28.18,
-      "pct_from_low": 10.47
+      "vol_ratio": 0.5,
+      "pct_from_high": -28.31,
+      "pct_from_low": 10.27
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet (Class A)",
-      "last": 289.92,
+      "last": 289.42,
       "changes": {
-        "WTD": 2.63,
-        "1W": 10.42,
-        "MTD": -1.7,
-        "1M": 9.37,
-        "1Q": -17.38,
-        "YTD": -7.12,
-        "1Y": -6.16
+        "WTD": 2.45,
+        "1W": 8.8,
+        "MTD": -1.87,
+        "1M": 2.67,
+        "1Q": -14.26,
+        "YTD": -7.28,
+        "1Y": -7.68
       },
-      "vol_ratio": 0.59,
-      "pct_from_high": -27.85,
-      "pct_from_low": 10.42
+      "vol_ratio": 0.55,
+      "pct_from_high": -27.97,
+      "pct_from_low": 10.23
     },
     {
       "ticker": "HON",
       "name": "Honeywell",
-      "last": 229.11,
+      "last": 231.82,
       "changes": {
-        "WTD": 0.71,
-        "1W": 5.44,
-        "MTD": 0.41,
-        "1M": 7.75,
-        "1Q": 8.49,
-        "YTD": 13.85,
-        "1Y": 13.34
+        "WTD": 1.9,
+        "1W": 7.35,
+        "MTD": 1.6,
+        "1M": 4.44,
+        "1Q": 9.4,
+        "YTD": 15.19,
+        "1Y": 14.95
       },
-      "vol_ratio": 0.52,
-      "pct_from_high": -10.9,
-      "pct_from_low": 14.13
+      "vol_ratio": 0.57,
+      "pct_from_high": -9.84,
+      "pct_from_low": 15.48
     },
     {
       "ticker": "IDXX",
       "name": "IDEXX Laboratories",
-      "last": 724.95,
+      "last": 724.43,
       "changes": {
-        "WTD": 2.0,
-        "1W": 4.98,
-        "MTD": 2.22,
-        "1M": 7.21,
-        "1Q": 39.01,
-        "YTD": 7.16,
-        "1Y": 3.25
+        "WTD": 1.93,
+        "1W": 3.63,
+        "MTD": 2.14,
+        "1M": 5.45,
+        "1Q": 38.77,
+        "YTD": 7.08,
+        "1Y": 6.17
       },
-      "vol_ratio": 0.64,
-      "pct_from_high": 0.0,
-      "pct_from_low": 43.64
+      "vol_ratio": 0.57,
+      "pct_from_high": -0.07,
+      "pct_from_low": 43.54
     },
     {
       "ticker": "INTC",
       "name": "Intel",
-      "last": 56.87,
+      "last": 58.0,
       "changes": {
-        "WTD": -3.28,
-        "1W": 10.81,
-        "MTD": -3.94,
-        "1M": 10.9,
-        "1Q": -54.09,
-        "YTD": 54.12,
-        "1Y": 56.37
+        "WTD": -1.36,
+        "1W": 8.11,
+        "MTD": -2.03,
+        "1M": -2.78,
+        "1Q": -52.69,
+        "YTD": 57.18,
+        "1Y": 59.56
       },
-      "vol_ratio": 0.86,
-      "pct_from_high": -59.65,
-      "pct_from_low": 57.27
+      "vol_ratio": 0.64,
+      "pct_from_high": -58.85,
+      "pct_from_low": 60.4
     },
     {
       "ticker": "INTU",
       "name": "Intuit",
-      "last": 278.02,
+      "last": 279.0,
       "changes": {
-        "WTD": 0.09,
-        "1W": 1.84,
-        "MTD": 2.76,
-        "1M": 2.8,
-        "1Q": -4.46,
-        "YTD": -57.44,
-        "1Y": -58.24
+        "WTD": 0.45,
+        "1W": 3.38,
+        "MTD": 3.13,
+        "1M": 1.29,
+        "1Q": -2.27,
+        "YTD": -57.29,
+        "1Y": -58.03
       },
-      "vol_ratio": 0.98,
-      "pct_from_high": -58.33,
-      "pct_from_low": 9.99
+      "vol_ratio": 0.65,
+      "pct_from_high": -58.18,
+      "pct_from_low": 10.38
     },
     {
       "ticker": "ISRG",
       "name": "Intuitive Surgical",
-      "last": 431.72,
+      "last": 436.0,
       "changes": {
-        "WTD": 3.41,
-        "1W": 7.45,
-        "MTD": 0.67,
-        "1M": 8.19,
-        "1Q": 7.37,
-        "YTD": -23.77,
-        "1Y": -25.54
+        "WTD": 4.43,
+        "1W": 7.08,
+        "MTD": 1.67,
+        "1M": 4.75,
+        "1Q": 9.47,
+        "YTD": -23.02,
+        "1Y": -24.48
       },
-      "vol_ratio": 0.82,
-      "pct_from_high": -27.18,
-      "pct_from_low": 30.03
+      "vol_ratio": 0.91,
+      "pct_from_high": -26.46,
+      "pct_from_low": 31.32
     },
     {
       "ticker": "KDP",
       "name": "Keurig Dr Pepper",
-      "last": 32.81,
+      "last": 33.16,
       "changes": {
-        "WTD": -1.53,
-        "1W": 1.58,
-        "MTD": -3.81,
-        "1M": -5.83,
-        "1Q": 4.88,
-        "YTD": 20.87,
-        "1Y": 19.88
+        "WTD": -0.48,
+        "1W": 2.57,
+        "MTD": -2.79,
+        "1M": -6.41,
+        "1Q": 5.17,
+        "YTD": 22.16,
+        "1Y": 22.64
       },
-      "vol_ratio": 0.84,
-      "pct_from_high": -14.22,
-      "pct_from_low": 31.5
+      "vol_ratio": 0.39,
+      "pct_from_high": -13.31,
+      "pct_from_low": 32.91
     },
     {
       "ticker": "KHC",
       "name": "Kraft Heinz",
-      "last": 23.64,
+      "last": 23.9,
       "changes": {
-        "WTD": 0.64,
-        "1W": 0.0,
-        "MTD": -5.26,
-        "1M": -5.41,
-        "1Q": 0.07,
-        "YTD": 4.17,
-        "1Y": 4.6
+        "WTD": 1.75,
+        "1W": 2.53,
+        "MTD": -4.21,
+        "1M": -3.26,
+        "1Q": 2.07,
+        "YTD": 5.31,
+        "1Y": 7.76
       },
-      "vol_ratio": 0.79,
-      "pct_from_high": -11.65,
-      "pct_from_low": 17.13
+      "vol_ratio": 0.54,
+      "pct_from_high": -10.68,
+      "pct_from_low": 18.42
     },
     {
       "ticker": "KLAC",
       "name": "KLA Corp",
-      "last": 138.4,
+      "last": 140.57,
       "changes": {
-        "WTD": -9.44,
-        "1W": 4.29,
-        "MTD": -5.19,
-        "1M": 9.09,
-        "1Q": -26.4,
-        "YTD": 14.5,
-        "1Y": 9.92
+        "WTD": -8.02,
+        "1W": -0.24,
+        "MTD": -3.7,
+        "1M": -3.62,
+        "1Q": -25.06,
+        "YTD": 16.29,
+        "1Y": 11.37
       },
-      "vol_ratio": 0.91,
-      "pct_from_high": -54.01,
-      "pct_from_low": 14.5
+      "vol_ratio": 0.47,
+      "pct_from_high": -53.29,
+      "pct_from_low": 16.29
     },
     {
       "ticker": "LIN",
       "name": "Linde",
-      "last": 502.56,
+      "last": 504.7,
       "changes": {
-        "WTD": 1.7,
-        "1W": 3.01,
-        "MTD": -4.95,
-        "1M": 0.25,
-        "1Q": 8.43,
-        "YTD": 19.39,
-        "1Y": 20.2
+        "WTD": 2.13,
+        "1W": 3.44,
+        "MTD": -4.54,
+        "1M": -2.08,
+        "1Q": 7.78,
+        "YTD": 19.9,
+        "1Y": 20.26
       },
-      "vol_ratio": 0.7,
-      "pct_from_high": -7.48,
-      "pct_from_low": 20.2
+      "vol_ratio": 0.48,
+      "pct_from_high": -7.08,
+      "pct_from_low": 20.36
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research",
-      "last": 180.08,
+      "last": 181.28,
       "changes": {
-        "WTD": -8.67,
-        "1W": 5.14,
-        "MTD": -8.94,
-        "1M": -1.58,
-        "1Q": -41.93,
-        "YTD": 5.68,
-        "1Y": 3.22
+        "WTD": -8.06,
+        "1W": -1.94,
+        "MTD": -8.34,
+        "1M": -13.44,
+        "1Q": -40.91,
+        "YTD": 6.38,
+        "1Y": 3.97
       },
-      "vol_ratio": 0.88,
-      "pct_from_high": -58.33,
-      "pct_from_low": 5.68
+      "vol_ratio": 0.67,
+      "pct_from_high": -58.05,
+      "pct_from_low": 6.38
     },
     {
       "ticker": "LULU",
       "name": "Lululemon Athletica",
-      "last": 91.71,
+      "last": 95.47,
       "changes": {
-        "WTD": 1.16,
-        "1W": 1.38,
-        "MTD": -9.25,
-        "1M": -10.63,
-        "1Q": -11.59,
-        "YTD": -55.87,
-        "1Y": -56.82
+        "WTD": 5.31,
+        "1W": 5.49,
+        "MTD": -5.53,
+        "1M": -8.75,
+        "1Q": -6.66,
+        "YTD": -54.06,
+        "1Y": -55.11
       },
       "vol_ratio": 0.86,
-      "pct_from_high": -57.52,
-      "pct_from_low": 1.97
+      "pct_from_high": -55.78,
+      "pct_from_low": 6.15
     },
     {
       "ticker": "MAR",
       "name": "Marriott International",
-      "last": 400.42,
+      "last": 399.05,
       "changes": {
-        "WTD": -0.63,
-        "1W": 0.61,
-        "MTD": -4.88,
-        "1M": -1.53,
-        "1Q": 15.24,
-        "YTD": 30.06,
-        "1Y": 28.6
+        "WTD": -0.97,
+        "1W": 0.83,
+        "MTD": -5.2,
+        "1M": -3.99,
+        "1Q": 13.67,
+        "YTD": 29.61,
+        "1Y": 28.03
       },
-      "vol_ratio": 0.73,
-      "pct_from_high": -7.33,
-      "pct_from_low": 30.06
+      "vol_ratio": 0.68,
+      "pct_from_high": -7.65,
+      "pct_from_low": 29.61
     },
     {
       "ticker": "MCHP",
       "name": "Microchip Technology",
-      "last": 66.14,
+      "last": 66.85,
       "changes": {
-        "WTD": 2.53,
-        "1W": 16.53,
-        "MTD": 6.78,
-        "1M": 20.29,
-        "1Q": -12.05,
-        "YTD": 6.44,
-        "1Y": 2.39
+        "WTD": 3.63,
+        "1W": 12.73,
+        "MTD": 7.93,
+        "1M": 9.2,
+        "1Q": -10.76,
+        "YTD": 7.58,
+        "1Y": 4.9
       },
-      "vol_ratio": 1.18,
-      "pct_from_high": -34.68,
-      "pct_from_low": 20.29
+      "vol_ratio": 0.7,
+      "pct_from_high": -33.98,
+      "pct_from_low": 21.58
     },
     {
       "ticker": "MDLZ",
       "name": "Mondelez International",
-      "last": 62.66,
+      "last": 63.27,
       "changes": {
-        "WTD": -0.71,
-        "1W": -1.04,
-        "MTD": -6.42,
-        "1M": -5.46,
-        "1Q": 3.49,
-        "YTD": 19.44,
-        "1Y": 19.48
+        "WTD": 0.25,
+        "1W": 1.09,
+        "MTD": -5.51,
+        "1M": -4.5,
+        "1Q": 3.89,
+        "YTD": 20.61,
+        "1Y": 21.0
       },
-      "vol_ratio": 0.88,
-      "pct_from_high": -7.59,
-      "pct_from_low": 24.82
+      "vol_ratio": 0.58,
+      "pct_from_high": -6.7,
+      "pct_from_low": 26.04
     },
     {
       "ticker": "MELI",
       "name": "MercadoLibre",
-      "last": 1508.9,
+      "last": 1517.36,
       "changes": {
-        "WTD": 3.59,
-        "1W": 8.17,
-        "MTD": -2.15,
-        "1M": 11.36,
-        "1Q": -17.39,
-        "YTD": -25.09,
-        "1Y": -24.31
+        "WTD": 4.17,
+        "1W": 6.98,
+        "MTD": -1.6,
+        "1M": 6.48,
+        "1Q": -15.67,
+        "YTD": -24.67,
+        "1Y": -23.94
       },
-      "vol_ratio": 0.71,
-      "pct_from_high": -34.25,
-      "pct_from_low": 11.36
+      "vol_ratio": 0.48,
+      "pct_from_high": -33.88,
+      "pct_from_low": 11.98
     },
     {
       "ticker": "META",
       "name": "Meta Platforms",
-      "last": 732.04,
+      "last": 730.22,
       "changes": {
-        "WTD": 2.75,
-        "1W": 11.3,
-        "MTD": 15.65,
-        "1M": 30.63,
-        "1Q": -0.54,
-        "YTD": 11.27,
-        "1Y": 11.03
+        "WTD": 2.49,
+        "1W": 7.72,
+        "MTD": 15.36,
+        "1M": 22.29,
+        "1Q": -1.79,
+        "YTD": 10.99,
+        "1Y": 10.18
       },
-      "vol_ratio": 0.78,
-      "pct_from_high": -5.79,
-      "pct_from_low": 39.59
+      "vol_ratio": 0.54,
+      "pct_from_high": -6.02,
+      "pct_from_low": 39.24
     },
     {
       "ticker": "MNST",
       "name": "Monster Beverage",
-      "last": 44.52,
+      "last": 44.4,
       "changes": {
-        "WTD": 0.5,
-        "1W": 2.58,
-        "MTD": 5.07,
-        "1M": 1.9,
-        "1Q": 0.56,
-        "YTD": 16.13,
-        "1Y": 14.65
+        "WTD": 0.23,
+        "1W": 1.05,
+        "MTD": 4.79,
+        "1M": 4.64,
+        "1Q": 1.12,
+        "YTD": 15.82,
+        "1Y": 14.33
       },
-      "vol_ratio": 0.91,
-      "pct_from_high": -10.91,
-      "pct_from_low": 24.85
+      "vol_ratio": 0.62,
+      "pct_from_high": -11.15,
+      "pct_from_low": 24.51
     },
     {
       "ticker": "MRVL",
       "name": "Marvell Technology",
-      "last": 161.53,
+      "last": 164.58,
       "changes": {
-        "WTD": -7.8,
-        "1W": 8.29,
-        "MTD": 11.45,
-        "1M": 32.1,
-        "1Q": -38.42,
-        "YTD": 90.4,
-        "1Y": 90.8
+        "WTD": -6.06,
+        "1W": 3.41,
+        "MTD": 13.56,
+        "1M": 13.71,
+        "1Q": -36.9,
+        "YTD": 94.0,
+        "1Y": 88.02
       },
-      "vol_ratio": 0.9,
-      "pct_from_high": -48.93,
-      "pct_from_low": 119.29
+      "vol_ratio": 0.44,
+      "pct_from_high": -47.96,
+      "pct_from_low": 123.44
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "last": 458.91,
+      "last": 460.21,
       "changes": {
-        "WTD": 1.5,
-        "1W": 8.67,
-        "MTD": -5.81,
-        "1M": -5.29,
-        "1Q": -7.67,
-        "YTD": -4.32,
-        "1Y": -4.58
+        "WTD": 1.78,
+        "1W": 8.98,
+        "MTD": -5.54,
+        "1M": -6.56,
+        "1Q": -7.89,
+        "YTD": -4.05,
+        "1Y": -4.69
       },
-      "vol_ratio": 0.62,
-      "pct_from_high": -17.27,
-      "pct_from_low": 30.56
+      "vol_ratio": 0.44,
+      "pct_from_high": -17.04,
+      "pct_from_low": 30.93
     },
     {
       "ticker": "MU",
       "name": "Micron Technology",
-      "last": 773.92,
+      "last": 771.03,
       "changes": {
-        "WTD": -4.02,
-        "1W": 4.13,
-        "MTD": 12.09,
-        "1M": 30.18,
-        "1Q": -29.39,
-        "YTD": 171.36,
-        "1Y": 180.13
+        "WTD": -4.38,
+        "1W": -3.84,
+        "MTD": 11.67,
+        "1M": 8.95,
+        "1Q": -28.06,
+        "YTD": 170.35,
+        "1Y": 179.4
       },
-      "vol_ratio": 0.71,
-      "pct_from_high": -36.21,
-      "pct_from_low": 180.45
+      "vol_ratio": 0.58,
+      "pct_from_high": -36.45,
+      "pct_from_low": 179.4
     },
     {
       "ticker": "NFLX",
       "name": "Netflix",
-      "last": 63.2,
+      "last": 64.75,
       "changes": {
-        "WTD": 2.71,
-        "1W": 7.91,
-        "MTD": 2.63,
-        "1M": 11.4,
-        "1Q": -12.42,
-        "YTD": -32.59,
-        "1Y": -32.21
+        "WTD": 5.23,
+        "1W": 8.64,
+        "MTD": 5.15,
+        "1M": 11.45,
+        "1Q": -9.26,
+        "YTD": -30.94,
+        "1Y": -30.75
       },
-      "vol_ratio": 0.85,
-      "pct_from_high": -41.37,
-      "pct_from_low": 11.4
+      "vol_ratio": 0.84,
+      "pct_from_high": -39.93,
+      "pct_from_low": 14.14
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "last": 134.93,
+      "last": 140.81,
       "changes": {
-        "WTD": -4.45,
-        "1W": 13.18,
-        "MTD": -11.41,
-        "1M": 7.66,
-        "1Q": -40.95,
-        "YTD": -27.37,
-        "1Y": -26.26
+        "WTD": -0.29,
+        "1W": 14.22,
+        "MTD": -7.55,
+        "1M": -14.55,
+        "1Q": -37.46,
+        "YTD": -24.2,
+        "1Y": -25.29
       },
-      "vol_ratio": 0.66,
-      "pct_from_high": -43.51,
-      "pct_from_low": 13.18
+      "vol_ratio": 0.7,
+      "pct_from_high": -41.05,
+      "pct_from_low": 18.11
     },
     {
       "ticker": "NXPI",
       "name": "NXP Semiconductors",
-      "last": 265.04,
+      "last": 269.74,
       "changes": {
-        "WTD": -3.13,
-        "1W": 9.67,
-        "MTD": 3.24,
-        "1M": 13.16,
-        "1Q": 12.01,
-        "YTD": 24.2,
-        "1Y": 17.76
+        "WTD": -1.41,
+        "1W": 6.76,
+        "MTD": 5.07,
+        "1M": 5.78,
+        "1Q": 15.03,
+        "YTD": 26.4,
+        "1Y": 21.42
       },
-      "vol_ratio": 0.72,
-      "pct_from_high": -19.38,
-      "pct_from_low": 43.12
+      "vol_ratio": 0.41,
+      "pct_from_high": -17.95,
+      "pct_from_low": 45.66
     },
     {
       "ticker": "ODFL",
       "name": "Old Dominion Freight Line",
-      "last": 169.64,
+      "last": 172.02,
       "changes": {
-        "WTD": 0.41,
-        "1W": 3.86,
-        "MTD": -3.4,
-        "1M": 1.08,
-        "1Q": -4.17,
-        "YTD": 8.82,
-        "1Y": 7.11
+        "WTD": 1.82,
+        "1W": 5.91,
+        "MTD": -2.05,
+        "1M": 0.6,
+        "1Q": -3.05,
+        "YTD": 10.34,
+        "1Y": 9.08
       },
-      "vol_ratio": 0.6,
-      "pct_from_high": -31.58,
-      "pct_from_low": 8.82
+      "vol_ratio": 0.33,
+      "pct_from_high": -30.62,
+      "pct_from_low": 10.34
     },
     {
       "ticker": "ON",
       "name": "ON Semiconductor",
-      "last": 68.06,
+      "last": 69.32,
       "changes": {
-        "WTD": -5.21,
-        "1W": 12.29,
-        "MTD": -0.34,
-        "1M": 11.87,
-        "1Q": -7.53,
-        "YTD": 25.69,
-        "1Y": 20.74
+        "WTD": -3.45,
+        "1W": 7.22,
+        "MTD": 1.51,
+        "1M": 3.82,
+        "1Q": -6.45,
+        "YTD": 28.01,
+        "1Y": 24.47
       },
-      "vol_ratio": 0.95,
-      "pct_from_high": -49.18,
-      "pct_from_low": 25.99
+      "vol_ratio": 0.71,
+      "pct_from_high": -48.24,
+      "pct_from_low": 28.32
     },
     {
       "ticker": "ORLY",
       "name": "O'Reilly Automotive",
-      "last": 88.13,
+      "last": 88.65,
       "changes": {
-        "WTD": 2.2,
-        "1W": 2.68,
-        "MTD": -6.84,
-        "1M": -4.88,
-        "1Q": 2.69,
-        "YTD": -3.38,
-        "1Y": -3.95
+        "WTD": 2.81,
+        "1W": 3.17,
+        "MTD": -6.29,
+        "1M": -5.31,
+        "1Q": 3.2,
+        "YTD": -2.81,
+        "1Y": -3.71
       },
-      "vol_ratio": 0.64,
-      "pct_from_high": -13.06,
-      "pct_from_low": 6.53
+      "vol_ratio": 0.86,
+      "pct_from_high": -12.55,
+      "pct_from_low": 7.16
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "last": 492.88,
+      "last": 496.6,
       "changes": {
-        "WTD": 1.11,
-        "1W": 12.11,
-        "MTD": 22.01,
-        "1M": 43.56,
-        "1Q": 31.59,
-        "YTD": 167.58,
-        "1Y": 160.11
+        "WTD": 1.88,
+        "1W": 9.08,
+        "MTD": 22.93,
+        "1M": 40.51,
+        "1Q": 26.26,
+        "YTD": 169.6,
+        "1Y": 163.98
       },
-      "vol_ratio": 0.68,
-      "pct_from_high": -0.08,
-      "pct_from_low": 247.91
+      "vol_ratio": 0.5,
+      "pct_from_high": 0.0,
+      "pct_from_low": 250.53
     },
     {
       "ticker": "PAYX",
       "name": "Paychex",
-      "last": 109.5,
+      "last": 110.8,
       "changes": {
-        "WTD": -0.28,
-        "1W": 2.93,
-        "MTD": -5.03,
-        "1M": -2.78,
-        "1Q": -3.42,
-        "YTD": 1.96,
-        "1Y": -0.43
+        "WTD": 0.9,
+        "1W": 3.43,
+        "MTD": -3.9,
+        "1M": -1.55,
+        "1Q": 7.12,
+        "YTD": 3.17,
+        "1Y": 1.44
       },
-      "vol_ratio": 2.19,
-      "pct_from_high": -13.13,
-      "pct_from_low": 32.29
+      "vol_ratio": 0.8,
+      "pct_from_high": -12.1,
+      "pct_from_low": 33.87
     },
     {
       "ticker": "PCAR",
       "name": "PACCAR",
-      "last": 105.13,
+      "last": 106.28,
       "changes": {
-        "WTD": 1.47,
-        "1W": 3.34,
-        "MTD": -0.52,
-        "1M": 4.69,
-        "1Q": -5.75,
-        "YTD": -1.15,
-        "1Y": -4.04
+        "WTD": 2.58,
+        "1W": 4.94,
+        "MTD": 0.57,
+        "1M": 2.63,
+        "1Q": -3.18,
+        "YTD": -0.07,
+        "1Y": -2.05
       },
-      "vol_ratio": 1.33,
-      "pct_from_high": -22.12,
-      "pct_from_low": 5.34
+      "vol_ratio": 0.62,
+      "pct_from_high": -21.27,
+      "pct_from_low": 6.49
     },
     {
       "ticker": "PDD",
       "name": "PDD Holdings",
-      "last": 89.33,
+      "last": 89.88,
       "changes": {
-        "WTD": 2.08,
-        "1W": 2.15,
-        "MTD": 1.33,
-        "1M": 6.75,
-        "1Q": 11.18,
-        "YTD": -21.22,
-        "1Y": -20.18
+        "WTD": 2.71,
+        "1W": 3.87,
+        "MTD": 1.95,
+        "1M": 3.14,
+        "1Q": 13.48,
+        "YTD": -20.73,
+        "1Y": -19.79
       },
-      "vol_ratio": 0.6,
-      "pct_from_high": -27.17,
-      "pct_from_low": 21.87
+      "vol_ratio": 0.69,
+      "pct_from_high": -26.72,
+      "pct_from_low": 22.62
     },
     {
       "ticker": "PEP",
       "name": "PepsiCo",
-      "last": 139.21,
+      "last": 139.7,
       "changes": {
-        "WTD": -0.11,
-        "1W": 1.35,
-        "MTD": -1.05,
-        "1M": 0.12,
-        "1Q": 7.25,
-        "YTD": 1.02,
-        "1Y": -1.4
+        "WTD": 0.24,
+        "1W": 2.65,
+        "MTD": -0.7,
+        "1M": 0.7,
+        "1Q": 8.46,
+        "YTD": 1.38,
+        "1Y": 1.26
       },
-      "vol_ratio": 0.58,
-      "pct_from_high": -14.96,
-      "pct_from_low": 13.72
+      "vol_ratio": 0.52,
+      "pct_from_high": -14.66,
+      "pct_from_low": 14.12
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
-      "last": 205.75,
+      "last": 207.83,
       "changes": {
-        "WTD": 0.73,
-        "1W": 15.62,
-        "MTD": 22.19,
-        "1M": 43.39,
-        "1Q": 11.22,
-        "YTD": 15.75,
-        "1Y": 6.07
+        "WTD": 1.75,
+        "1W": 13.59,
+        "MTD": 23.42,
+        "1M": 30.42,
+        "1Q": 8.36,
+        "YTD": 16.92,
+        "1Y": 7.06
       },
       "vol_ratio": 0.92,
-      "pct_from_high": -1.58,
-      "pct_from_low": 91.81
+      "pct_from_high": -0.58,
+      "pct_from_low": 93.74
     },
     {
       "ticker": "PYPL",
       "name": "PayPal Holdings",
-      "last": 55.62,
+      "last": 56.42,
       "changes": {
-        "WTD": 0.44,
-        "1W": 4.84,
-        "MTD": -5.76,
-        "1M": 4.62,
-        "1Q": 5.41,
-        "YTD": -3.66,
-        "1Y": -6.05
+        "WTD": 1.9,
+        "1W": 5.12,
+        "MTD": -4.4,
+        "1M": 2.38,
+        "1Q": 7.71,
+        "YTD": -2.27,
+        "1Y": -3.96
       },
-      "vol_ratio": 0.56,
-      "pct_from_high": -10.29,
-      "pct_from_low": 43.91
+      "vol_ratio": 0.54,
+      "pct_from_high": -8.99,
+      "pct_from_low": 46.0
     },
     {
       "ticker": "QCOM",
       "name": "Qualcomm",
-      "last": 161.79,
+      "last": 164.19,
       "changes": {
-        "WTD": -4.18,
-        "1W": 10.83,
-        "MTD": -4.71,
-        "1M": 8.5,
-        "1Q": -17.95,
-        "YTD": -3.4,
-        "1Y": -5.16
+        "WTD": -2.76,
+        "1W": 4.44,
+        "MTD": -3.3,
+        "1M": -0.17,
+        "1Q": -16.29,
+        "YTD": -1.97,
+        "1Y": -4.04
       },
-      "vol_ratio": 0.86,
-      "pct_from_high": -34.6,
-      "pct_from_low": 32.33
+      "vol_ratio": 0.55,
+      "pct_from_high": -33.63,
+      "pct_from_low": 34.29
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "last": 1032.19,
+      "last": 1043.34,
       "changes": {
-        "WTD": 0.22,
-        "1W": 2.15,
-        "MTD": 6.46,
-        "1M": 12.11,
-        "1Q": 28.53,
-        "YTD": 34.38,
-        "1Y": 33.09
+        "WTD": 1.3,
+        "1W": 2.04,
+        "MTD": 7.61,
+        "1M": 10.73,
+        "1Q": 30.25,
+        "YTD": 35.83,
+        "1Y": 33.53
       },
-      "vol_ratio": 0.67,
-      "pct_from_high": -2.67,
-      "pct_from_low": 72.22
+      "vol_ratio": 0.41,
+      "pct_from_high": -1.62,
+      "pct_from_low": 74.08
     },
     {
       "ticker": "ROP",
       "name": "Roper Technologies",
-      "last": 452.82,
+      "last": 446.64,
       "changes": {
-        "WTD": -0.56,
-        "1W": 1.39,
-        "MTD": -6.08,
-        "1M": -1.52,
-        "1Q": 24.77,
-        "YTD": 2.71,
-        "1Y": 1.77
+        "WTD": -1.92,
+        "1W": 0.29,
+        "MTD": -7.36,
+        "1M": -2.51,
+        "1Q": 22.22,
+        "YTD": 1.31,
+        "1Y": 0.36
       },
-      "vol_ratio": 0.6,
-      "pct_from_high": -8.07,
-      "pct_from_low": 44.6
+      "vol_ratio": 0.63,
+      "pct_from_high": -9.32,
+      "pct_from_low": 42.63
     },
     {
       "ticker": "ROST",
       "name": "Ross Stores",
-      "last": 194.58,
+      "last": 196.16,
       "changes": {
-        "WTD": -2.36,
-        "1W": 1.08,
-        "MTD": -9.93,
-        "1M": -8.64,
-        "1Q": -16.12,
-        "YTD": 8.91,
-        "1Y": 8.59
+        "WTD": -1.57,
+        "1W": -0.92,
+        "MTD": -9.19,
+        "1M": -9.42,
+        "1Q": -15.97,
+        "YTD": 9.8,
+        "1Y": 9.51
       },
-      "vol_ratio": 0.78,
-      "pct_from_high": -23.44,
-      "pct_from_low": 8.91
+      "vol_ratio": 0.46,
+      "pct_from_high": -22.82,
+      "pct_from_low": 9.8
     },
     {
       "ticker": "SBUX",
       "name": "Starbucks",
-      "last": 104.72,
+      "last": 105.4,
       "changes": {
-        "WTD": -0.15,
-        "1W": 1.77,
-        "MTD": -4.16,
-        "1M": 1.54,
-        "1Q": 10.75,
-        "YTD": 27.36,
-        "1Y": 24.47
+        "WTD": 0.5,
+        "1W": 4.76,
+        "MTD": -3.53,
+        "1M": -0.9,
+        "1Q": 12.62,
+        "YTD": 28.19,
+        "1Y": 28.72
       },
-      "vol_ratio": 0.78,
-      "pct_from_high": -4.81,
-      "pct_from_low": 27.89
+      "vol_ratio": 0.45,
+      "pct_from_high": -4.19,
+      "pct_from_low": 28.72
     },
     {
       "ticker": "SNPS",
       "name": "Synopsys",
-      "last": 422.1,
+      "last": 422.41,
       "changes": {
-        "WTD": -12.22,
-        "1W": -5.62,
-        "MTD": -1.24,
-        "1M": 6.55,
-        "1Q": 3.14,
-        "YTD": -10.14,
-        "1Y": -12.29
+        "WTD": -12.16,
+        "1W": -6.36,
+        "MTD": -1.17,
+        "1M": -1.07,
+        "1Q": 2.26,
+        "YTD": -10.07,
+        "1Y": -11.16
       },
-      "vol_ratio": 1.37,
-      "pct_from_high": -21.04,
-      "pct_from_low": 14.79
+      "vol_ratio": 0.88,
+      "pct_from_high": -20.98,
+      "pct_from_low": 14.88
     },
     {
       "ticker": "TEAM",
       "name": "Atlassian",
-      "last": 127.43,
+      "last": 125.33,
       "changes": {
-        "WTD": -0.2,
-        "1W": 3.13,
-        "MTD": -12.11,
-        "1M": -5.36,
-        "1Q": -32.45,
-        "YTD": -21.41,
-        "1Y": -22.51
+        "WTD": -1.85,
+        "1W": 2.35,
+        "MTD": -13.55,
+        "1M": -10.21,
+        "1Q": -35.75,
+        "YTD": -22.7,
+        "1Y": -22.82
       },
-      "vol_ratio": 0.55,
-      "pct_from_high": -44.01,
-      "pct_from_low": 122.97
+      "vol_ratio": 0.62,
+      "pct_from_high": -44.94,
+      "pct_from_low": 119.3
     },
     {
       "ticker": "TMUS",
       "name": "T-Mobile US",
-      "last": 169.05,
+      "last": 169.48,
       "changes": {
-        "WTD": 2.48,
-        "1W": 8.46,
-        "MTD": -0.03,
-        "1M": 2.8,
-        "1Q": 4.82,
-        "YTD": -14.81,
-        "1Y": -11.64
+        "WTD": 2.74,
+        "1W": 10.0,
+        "MTD": 0.22,
+        "1M": 2.59,
+        "1Q": 3.03,
+        "YTD": -14.59,
+        "1Y": -12.27
       },
-      "vol_ratio": 0.62,
-      "pct_from_high": -22.3,
-      "pct_from_low": 16.17
+      "vol_ratio": 0.46,
+      "pct_from_high": -22.11,
+      "pct_from_low": 16.47
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "last": 392.16,
+      "last": 394.02,
       "changes": {
-        "WTD": -0.3,
-        "1W": 7.09,
-        "MTD": -5.21,
-        "1M": 13.4,
-        "1Q": 3.5,
-        "YTD": -12.8,
-        "1Y": -19.76
+        "WTD": 0.18,
+        "1W": 8.38,
+        "MTD": -4.76,
+        "1M": 2.22,
+        "1Q": 3.66,
+        "YTD": -12.39,
+        "1Y": -18.85
       },
-      "vol_ratio": 0.5,
-      "pct_from_high": -19.76,
-      "pct_from_low": 31.46
+      "vol_ratio": 0.59,
+      "pct_from_high": -18.85,
+      "pct_from_low": 32.08
     },
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "last": 15.43,
+      "last": 15.02,
       "changes": {
-        "WTD": -0.45,
-        "1W": 9.05,
-        "MTD": 5.68,
-        "1M": 15.32,
-        "1Q": 17.07,
-        "YTD": -59.35,
-        "1Y": -58.62
+        "WTD": -3.1,
+        "1W": 4.96,
+        "MTD": 2.88,
+        "1M": 6.83,
+        "1Q": 18.45,
+        "YTD": -60.43,
+        "1Y": -59.88
       },
-      "vol_ratio": 0.82,
-      "pct_from_high": -61.53,
-      "pct_from_low": 29.45
+      "vol_ratio": 1.0,
+      "pct_from_high": -62.55,
+      "pct_from_low": 26.01
     },
     {
       "ticker": "TTWO",
       "name": "Take-Two Interactive",
-      "last": 212.19,
+      "last": 211.3,
       "changes": {
-        "WTD": 1.04,
-        "1W": 2.17,
-        "MTD": -10.7,
-        "1M": 1.04,
-        "1Q": 3.24,
-        "YTD": -17.12,
-        "1Y": -14.64
+        "WTD": 0.61,
+        "1W": 4.82,
+        "MTD": -11.07,
+        "1M": 0.93,
+        "1Q": 2.41,
+        "YTD": -17.47,
+        "1Y": -15.22
       },
-      "vol_ratio": 0.42,
-      "pct_from_high": -17.89,
-      "pct_from_low": 11.86
+      "vol_ratio": 0.48,
+      "pct_from_high": -18.23,
+      "pct_from_low": 11.39
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments",
-      "last": 291.86,
+      "last": 293.7,
       "changes": {
-        "WTD": -2.68,
-        "1W": 12.67,
-        "MTD": 2.61,
-        "1M": 10.66,
-        "1Q": 8.06,
-        "YTD": 71.89,
-        "1Y": 66.77
+        "WTD": -2.07,
+        "1W": 7.48,
+        "MTD": 3.26,
+        "1M": 0.86,
+        "1Q": 8.26,
+        "YTD": 72.98,
+        "1Y": 69.47
       },
-      "vol_ratio": 0.65,
-      "pct_from_high": -11.28,
-      "pct_from_low": 71.89
+      "vol_ratio": 0.48,
+      "pct_from_high": -10.72,
+      "pct_from_low": 72.98
     },
     {
       "ticker": "VRSK",
       "name": "Verisk Analytics",
-      "last": 210.65,
+      "last": 212.48,
       "changes": {
-        "WTD": 1.81,
-        "1W": 1.61,
-        "MTD": 3.88,
-        "1M": 4.48,
-        "1Q": 22.8,
-        "YTD": -4.86,
-        "1Y": -3.45
+        "WTD": 2.69,
+        "1W": 2.72,
+        "MTD": 4.78,
+        "1M": 6.54,
+        "1Q": 23.97,
+        "YTD": -4.03,
+        "1Y": -1.73
       },
-      "vol_ratio": 1.04,
-      "pct_from_high": -5.35,
-      "pct_from_low": 35.36
+      "vol_ratio": 0.43,
+      "pct_from_high": -4.53,
+      "pct_from_low": 36.53
     },
     {
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals",
-      "last": 517.44,
+      "last": 522.31,
       "changes": {
-        "WTD": -1.43,
-        "1W": -0.46,
-        "MTD": -0.06,
-        "1M": 0.47,
-        "1Q": 0.48,
-        "YTD": 14.13,
-        "1Y": 12.41
+        "WTD": -0.5,
+        "1W": 1.04,
+        "MTD": 0.88,
+        "1M": -3.01,
+        "1Q": 1.16,
+        "YTD": 15.21,
+        "1Y": 13.74
       },
-      "vol_ratio": 1.18,
-      "pct_from_high": -8.27,
-      "pct_from_low": 22.26
+      "vol_ratio": 0.72,
+      "pct_from_high": -7.41,
+      "pct_from_low": 23.41
     },
     {
       "ticker": "WBD",
@@ -1580,317 +1580,331 @@
     {
       "ticker": "WDAY",
       "name": "Workday",
-      "last": 165.3,
+      "last": 162.77,
       "changes": {
-        "WTD": 0.79,
-        "1W": 2.53,
-        "MTD": -6.93,
-        "1M": -5.28,
-        "1Q": -12.18,
-        "YTD": -23.04,
-        "1Y": -24.17
+        "WTD": -0.76,
+        "1W": 1.53,
+        "MTD": -8.35,
+        "1M": -7.56,
+        "1Q": -15.39,
+        "YTD": -24.22,
+        "1Y": -24.45
       },
-      "vol_ratio": 0.64,
-      "pct_from_high": -25.1,
-      "pct_from_low": 46.93
+      "vol_ratio": 0.65,
+      "pct_from_high": -26.25,
+      "pct_from_low": 44.68
     },
     {
       "ticker": "XEL",
       "name": "Xcel Energy",
-      "last": 78.93,
+      "last": 79.4,
       "changes": {
-        "WTD": 1.24,
-        "1W": 2.33,
-        "MTD": -2.29,
-        "1M": -0.47,
-        "1Q": 9.53,
-        "YTD": 9.34,
-        "1Y": 10.2
+        "WTD": 1.85,
+        "1W": 3.52,
+        "MTD": -1.71,
+        "1M": -1.38,
+        "1Q": 12.37,
+        "YTD": 9.99,
+        "1Y": 10.62
       },
-      "vol_ratio": 0.67,
-      "pct_from_high": -4.22,
-      "pct_from_low": 13.75
+      "vol_ratio": 0.64,
+      "pct_from_high": -3.65,
+      "pct_from_low": 14.43
     },
     {
       "ticker": "ZS",
       "name": "Zscaler",
-      "last": 282.74,
+      "last": 287.24,
       "changes": {
-        "WTD": -0.6,
-        "1W": 9.39,
-        "MTD": 8.55,
-        "1M": 45.13,
-        "1Q": 34.52,
-        "YTD": 25.71,
-        "1Y": 21.84
+        "WTD": 0.98,
+        "1W": 9.57,
+        "MTD": 10.28,
+        "1M": 25.3,
+        "1Q": 33.94,
+        "YTD": 27.71,
+        "1Y": 25.26
       },
-      "vol_ratio": 0.31,
-      "pct_from_high": -6.61,
-      "pct_from_low": 139.51
+      "vol_ratio": 0.3,
+      "pct_from_high": -5.12,
+      "pct_from_low": 143.32
     }
   ],
   "leaders": {
     "WTD": {
       "gainers": [
         {
-          "ticker": "CSGP",
-          "name": "CoStar Group",
-          "last": 32.15,
-          "change": 5.55,
-          "vol_ratio": 0.85
-        },
-        {
-          "ticker": "CPRT",
-          "name": "Copart",
-          "last": 33.58,
-          "change": 3.93,
-          "vol_ratio": 1.12
-        },
-        {
-          "ticker": "FTNT",
-          "name": "Fortinet",
-          "last": 196.73,
-          "change": 3.64,
-          "vol_ratio": 0.66
-        },
-        {
-          "ticker": "MELI",
-          "name": "MercadoLibre",
-          "last": 1508.9,
-          "change": 3.59,
-          "vol_ratio": 0.71
-        },
-        {
-          "ticker": "ISRG",
-          "name": "Intuitive Surgical",
-          "last": 431.72,
-          "change": 3.41,
-          "vol_ratio": 0.82
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon",
-          "last": 272.83,
-          "change": 3.2,
-          "vol_ratio": 0.92
-        },
-        {
-          "ticker": "GILD",
-          "name": "Gilead Sciences",
-          "last": 161.51,
-          "change": 3.16,
-          "vol_ratio": 1.18
-        },
-        {
-          "ticker": "META",
-          "name": "Meta Platforms",
-          "last": 732.04,
-          "change": 2.75,
-          "vol_ratio": 0.78
+          "ticker": "LULU",
+          "name": "Lululemon Athletica",
+          "last": 95.47,
+          "change": 5.31,
+          "vol_ratio": 0.86
         },
         {
           "ticker": "NFLX",
           "name": "Netflix",
-          "last": 63.2,
-          "change": 2.71,
-          "vol_ratio": 0.85
+          "last": 64.75,
+          "change": 5.23,
+          "vol_ratio": 0.84
         },
         {
-          "ticker": "GOOG",
-          "name": "Alphabet (Class C)",
-          "last": 286.02,
-          "change": 2.66,
-          "vol_ratio": 0.54
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "last": 199.41,
+          "change": 5.05,
+          "vol_ratio": 0.51
+        },
+        {
+          "ticker": "CPRT",
+          "name": "Copart",
+          "last": 33.83,
+          "change": 4.7,
+          "vol_ratio": 0.76
+        },
+        {
+          "ticker": "ISRG",
+          "name": "Intuitive Surgical",
+          "last": 436.0,
+          "change": 4.43,
+          "vol_ratio": 0.91
+        },
+        {
+          "ticker": "MELI",
+          "name": "MercadoLibre",
+          "last": 1517.36,
+          "change": 4.17,
+          "vol_ratio": 0.48
+        },
+        {
+          "ticker": "MCHP",
+          "name": "Microchip Technology",
+          "last": 66.85,
+          "change": 3.63,
+          "vol_ratio": 0.7
+        },
+        {
+          "ticker": "GILD",
+          "name": "Gilead Sciences",
+          "last": 161.97,
+          "change": 3.46,
+          "vol_ratio": 0.76
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon",
+          "last": 273.24,
+          "change": 3.35,
+          "vol_ratio": 0.53
+        },
+        {
+          "ticker": "CSGP",
+          "name": "CoStar Group",
+          "last": 31.36,
+          "change": 2.95,
+          "vol_ratio": 0.74
         }
       ],
       "losers": [
         {
           "ticker": "CDNS",
           "name": "Cadence Design Systems",
-          "last": 277.71,
-          "change": -14.37,
-          "vol_ratio": 1.63
+          "last": 278.68,
+          "change": -14.08,
+          "vol_ratio": 0.95
         },
         {
           "ticker": "SNPS",
           "name": "Synopsys",
-          "last": 422.1,
-          "change": -12.22,
-          "vol_ratio": 1.37
-        },
-        {
-          "ticker": "KLAC",
-          "name": "KLA Corp",
-          "last": 138.4,
-          "change": -9.44,
-          "vol_ratio": 0.91
+          "last": 422.41,
+          "change": -12.16,
+          "vol_ratio": 0.88
         },
         {
           "ticker": "LRCX",
           "name": "Lam Research",
-          "last": 180.08,
-          "change": -8.67,
-          "vol_ratio": 0.88
+          "last": 181.28,
+          "change": -8.06,
+          "vol_ratio": 0.67
+        },
+        {
+          "ticker": "KLAC",
+          "name": "KLA Corp",
+          "last": 140.57,
+          "change": -8.02,
+          "vol_ratio": 0.47
         },
         {
           "ticker": "AMAT",
           "name": "Applied Materials",
-          "last": 299.95,
-          "change": -8.62,
-          "vol_ratio": 0.83
+          "last": 302.12,
+          "change": -7.96,
+          "vol_ratio": 0.7
         },
         {
           "ticker": "MRVL",
           "name": "Marvell Technology",
-          "last": 161.53,
-          "change": -7.8,
-          "vol_ratio": 0.9
+          "last": 164.58,
+          "change": -6.06,
+          "vol_ratio": 0.44
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices",
-          "last": 475.64,
-          "change": -7.25,
+          "last": 487.62,
+          "change": -4.92,
+          "vol_ratio": 0.55
+        },
+        {
+          "ticker": "GFS",
+          "name": "GlobalFoundries",
+          "last": 38.04,
+          "change": -4.9,
           "vol_ratio": 0.83
         },
         {
           "ticker": "ASML",
           "name": "ASML Holding",
-          "last": 1350.0,
-          "change": -5.89,
-          "vol_ratio": 0.84
+          "last": 1365.01,
+          "change": -4.84,
+          "vol_ratio": 0.67
         },
         {
-          "ticker": "GFS",
-          "name": "GlobalFoundries",
-          "last": 37.72,
-          "change": -5.7,
-          "vol_ratio": 0.77
-        },
-        {
-          "ticker": "ON",
-          "name": "ON Semiconductor",
-          "last": 68.06,
-          "change": -5.21,
-          "vol_ratio": 0.95
+          "ticker": "MU",
+          "name": "Micron Technology",
+          "last": 771.03,
+          "change": -4.38,
+          "vol_ratio": 0.58
         }
       ]
     },
     "1W": {
       "gainers": [
         {
-          "ticker": "ARM",
-          "name": "Arm Holdings",
-          "last": 187.13,
-          "change": 19.62,
-          "vol_ratio": 0.9
-        },
-        {
-          "ticker": "MCHP",
-          "name": "Microchip Technology",
-          "last": 66.14,
-          "change": 16.53,
-          "vol_ratio": 1.18
-        },
-        {
-          "ticker": "PLTR",
-          "name": "Palantir Technologies",
-          "last": 205.75,
-          "change": 15.62,
-          "vol_ratio": 0.92
-        },
-        {
-          "ticker": "CEG",
-          "name": "Constellation Energy",
-          "last": 279.81,
-          "change": 15.49,
-          "vol_ratio": 0.65
-        },
-        {
-          "ticker": "APP",
-          "name": "AppLovin",
-          "last": 497.6,
-          "change": 15.04,
-          "vol_ratio": 0.83
-        },
-        {
           "ticker": "FTNT",
           "name": "Fortinet",
-          "last": 196.73,
-          "change": 14.64,
-          "vol_ratio": 0.66
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices",
-          "last": 475.64,
-          "change": 14.39,
-          "vol_ratio": 0.83
+          "last": 199.41,
+          "change": 14.52,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "last": 134.93,
-          "change": 13.18,
-          "vol_ratio": 0.66
+          "last": 140.81,
+          "change": 14.22,
+          "vol_ratio": 0.7
         },
         {
-          "ticker": "TXN",
-          "name": "Texas Instruments",
-          "last": 291.86,
-          "change": 12.67,
-          "vol_ratio": 0.65
+          "ticker": "PLTR",
+          "name": "Palantir Technologies",
+          "last": 207.83,
+          "change": 13.59,
+          "vol_ratio": 0.92
         },
         {
-          "ticker": "ON",
-          "name": "ON Semiconductor",
-          "last": 68.06,
-          "change": 12.29,
-          "vol_ratio": 0.95
+          "ticker": "MCHP",
+          "name": "Microchip Technology",
+          "last": 66.85,
+          "change": 12.73,
+          "vol_ratio": 0.7
+        },
+        {
+          "ticker": "CEG",
+          "name": "Constellation Energy",
+          "last": 281.66,
+          "change": 11.77,
+          "vol_ratio": 0.57
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "last": 399.65,
+          "change": 11.01,
+          "vol_ratio": 0.51
+        },
+        {
+          "ticker": "APP",
+          "name": "AppLovin",
+          "last": 496.49,
+          "change": 10.77,
+          "vol_ratio": 0.69
+        },
+        {
+          "ticker": "TMUS",
+          "name": "T-Mobile US",
+          "last": 169.48,
+          "change": 10.0,
+          "vol_ratio": 0.46
+        },
+        {
+          "ticker": "ARM",
+          "name": "Arm Holdings",
+          "last": 187.6,
+          "change": 9.84,
+          "vol_ratio": 0.62
+        },
+        {
+          "ticker": "ZS",
+          "name": "Zscaler",
+          "last": 287.24,
+          "change": 9.57,
+          "vol_ratio": 0.3
         }
       ],
       "losers": [
         {
           "ticker": "CDNS",
           "name": "Cadence Design Systems",
-          "last": 277.71,
-          "change": -8.12,
-          "vol_ratio": 1.63
+          "last": 278.68,
+          "change": -9.29,
+          "vol_ratio": 0.95
         },
         {
           "ticker": "SNPS",
           "name": "Synopsys",
-          "last": 422.1,
-          "change": -5.62,
-          "vol_ratio": 1.37
-        },
-        {
-          "ticker": "MDLZ",
-          "name": "Mondelez International",
-          "last": 62.66,
-          "change": -1.04,
+          "last": 422.41,
+          "change": -6.36,
           "vol_ratio": 0.88
         },
         {
-          "ticker": "AZN",
-          "name": "AstraZeneca",
-          "last": 175.61,
-          "change": -0.96,
-          "vol_ratio": 0.88
+          "ticker": "MU",
+          "name": "Micron Technology",
+          "last": 771.03,
+          "change": -3.84,
+          "vol_ratio": 0.58
         },
         {
-          "ticker": "VRTX",
-          "name": "Vertex Pharmaceuticals",
-          "last": 517.44,
-          "change": -0.46,
-          "vol_ratio": 1.18
+          "ticker": "LRCX",
+          "name": "Lam Research",
+          "last": 181.28,
+          "change": -1.94,
+          "vol_ratio": 0.67
         },
         {
-          "ticker": "FAST",
-          "name": "Fastenal",
-          "last": 51.22,
-          "change": -0.19,
-          "vol_ratio": 0.73
+          "ticker": "ROST",
+          "name": "Ross Stores",
+          "last": 196.16,
+          "change": -0.92,
+          "vol_ratio": 0.46
+        },
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "last": 302.12,
+          "change": -0.91,
+          "vol_ratio": 0.7
+        },
+        {
+          "ticker": "ADSK",
+          "name": "Autodesk",
+          "last": 215.8,
+          "change": -0.47,
+          "vol_ratio": 0.52
+        },
+        {
+          "ticker": "KLAC",
+          "name": "KLA Corp",
+          "last": 140.57,
+          "change": -0.24,
+          "vol_ratio": 0.47
         },
         {
           "ticker": "WBD",
@@ -1900,25 +1914,11 @@
           "vol_ratio": 1.0
         },
         {
-          "ticker": "KHC",
-          "name": "Kraft Heinz",
-          "last": 23.64,
-          "change": 0.0,
-          "vol_ratio": 0.79
-        },
-        {
           "ticker": "EA",
           "name": "Electronic Arts",
           "last": 209.7,
           "change": 0.0,
           "vol_ratio": 1.0
-        },
-        {
-          "ticker": "MAR",
-          "name": "Marriott International",
-          "last": 400.42,
-          "change": 0.61,
-          "vol_ratio": 0.73
         }
       ]
     },
@@ -1927,144 +1927,144 @@
         {
           "ticker": "FTNT",
           "name": "Fortinet",
-          "last": 196.73,
-          "change": 36.22,
-          "vol_ratio": 0.66
+          "last": 199.41,
+          "change": 38.08,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems",
-          "last": 130.62,
-          "change": 33.11,
-          "vol_ratio": 0.9
+          "last": 131.09,
+          "change": 33.59,
+          "vol_ratio": 1.41
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "last": 399.65,
+          "change": 23.46,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "PLTR",
           "name": "Palantir Technologies",
-          "last": 205.75,
-          "change": 22.19,
+          "last": 207.83,
+          "change": 23.42,
           "vol_ratio": 0.92
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
-          "last": 492.88,
-          "change": 22.01,
-          "vol_ratio": 0.68
+          "last": 496.6,
+          "change": 22.93,
+          "vol_ratio": 0.5
         },
         {
           "ticker": "APP",
           "name": "AppLovin",
-          "last": 497.6,
-          "change": 21.69,
-          "vol_ratio": 0.83
-        },
-        {
-          "ticker": "AVGO",
-          "name": "Broadcom",
-          "last": 388.94,
-          "change": 20.15,
-          "vol_ratio": 0.71
+          "last": 496.49,
+          "change": 21.42,
+          "vol_ratio": 0.69
         },
         {
           "ticker": "CHTR",
           "name": "Charter Communications",
-          "last": 175.69,
-          "change": 16.95,
-          "vol_ratio": 0.44
+          "last": 179.18,
+          "change": 19.27,
+          "vol_ratio": 0.43
         },
         {
           "ticker": "CEG",
           "name": "Constellation Energy",
-          "last": 279.81,
-          "change": 16.73,
-          "vol_ratio": 0.65
+          "last": 281.66,
+          "change": 17.51,
+          "vol_ratio": 0.57
         },
         {
           "ticker": "META",
           "name": "Meta Platforms",
-          "last": 732.04,
-          "change": 15.65,
-          "vol_ratio": 0.78
+          "last": 730.22,
+          "change": 15.36,
+          "vol_ratio": 0.54
         },
         {
           "ticker": "DDOG",
           "name": "Datadog",
-          "last": 196.45,
-          "change": 14.98,
-          "vol_ratio": 0.58
+          "last": 195.2,
+          "change": 14.25,
+          "vol_ratio": 0.35
         }
       ],
       "losers": [
         {
           "ticker": "TEAM",
           "name": "Atlassian",
-          "last": 127.43,
-          "change": -12.11,
-          "vol_ratio": 0.55
-        },
-        {
-          "ticker": "NVDA",
-          "name": "NVIDIA",
-          "last": 134.93,
-          "change": -11.41,
-          "vol_ratio": 0.66
+          "last": 125.33,
+          "change": -13.55,
+          "vol_ratio": 0.62
         },
         {
           "ticker": "TTWO",
           "name": "Take-Two Interactive",
-          "last": 212.19,
-          "change": -10.7,
-          "vol_ratio": 0.42
-        },
-        {
-          "ticker": "ROST",
-          "name": "Ross Stores",
-          "last": 194.58,
-          "change": -9.93,
-          "vol_ratio": 0.78
-        },
-        {
-          "ticker": "AMAT",
-          "name": "Applied Materials",
-          "last": 299.95,
-          "change": -9.55,
-          "vol_ratio": 0.83
-        },
-        {
-          "ticker": "CDNS",
-          "name": "Cadence Design Systems",
-          "last": 277.71,
-          "change": -9.52,
-          "vol_ratio": 1.63
-        },
-        {
-          "ticker": "LULU",
-          "name": "Lululemon Athletica",
-          "last": 91.71,
-          "change": -9.25,
-          "vol_ratio": 0.86
-        },
-        {
-          "ticker": "ADBE",
-          "name": "Adobe",
-          "last": 205.89,
-          "change": -9.07,
-          "vol_ratio": 0.64
-        },
-        {
-          "ticker": "LRCX",
-          "name": "Lam Research",
-          "last": 180.08,
-          "change": -8.94,
-          "vol_ratio": 0.88
+          "last": 211.3,
+          "change": -11.07,
+          "vol_ratio": 0.48
         },
         {
           "ticker": "ADSK",
           "name": "Autodesk",
-          "last": 220.12,
-          "change": -8.88,
-          "vol_ratio": 1.05
+          "last": 215.8,
+          "change": -10.66,
+          "vol_ratio": 0.52
+        },
+        {
+          "ticker": "ADBE",
+          "name": "Adobe",
+          "last": 205.06,
+          "change": -9.44,
+          "vol_ratio": 0.55
+        },
+        {
+          "ticker": "CDNS",
+          "name": "Cadence Design Systems",
+          "last": 278.68,
+          "change": -9.2,
+          "vol_ratio": 0.95
+        },
+        {
+          "ticker": "ROST",
+          "name": "Ross Stores",
+          "last": 196.16,
+          "change": -9.19,
+          "vol_ratio": 0.46
+        },
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "last": 302.12,
+          "change": -8.9,
+          "vol_ratio": 0.7
+        },
+        {
+          "ticker": "WDAY",
+          "name": "Workday",
+          "last": 162.77,
+          "change": -8.35,
+          "vol_ratio": 0.65
+        },
+        {
+          "ticker": "LRCX",
+          "name": "Lam Research",
+          "last": 181.28,
+          "change": -8.34,
+          "vol_ratio": 0.67
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "last": 140.81,
+          "change": -7.55,
+          "vol_ratio": 0.7
         }
       ]
     },
@@ -2073,144 +2073,144 @@
         {
           "ticker": "FTNT",
           "name": "Fortinet",
-          "last": 196.73,
-          "change": 57.94,
-          "vol_ratio": 0.66
-        },
-        {
-          "ticker": "ZS",
-          "name": "Zscaler",
-          "last": 282.74,
-          "change": 45.13,
-          "vol_ratio": 0.31
-        },
-        {
-          "ticker": "CSCO",
-          "name": "Cisco Systems",
-          "last": 130.62,
-          "change": 44.11,
-          "vol_ratio": 0.9
+          "last": 199.41,
+          "change": 52.11,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
-          "last": 492.88,
-          "change": 43.56,
-          "vol_ratio": 0.68
-        },
-        {
-          "ticker": "PLTR",
-          "name": "Palantir Technologies",
-          "last": 205.75,
-          "change": 43.39,
-          "vol_ratio": 0.92
-        },
-        {
-          "ticker": "APP",
-          "name": "AppLovin",
-          "last": 497.6,
-          "change": 42.87,
-          "vol_ratio": 0.83
+          "last": 496.6,
+          "change": 40.51,
+          "vol_ratio": 0.5
         },
         {
           "ticker": "CHTR",
           "name": "Charter Communications",
-          "last": 175.69,
-          "change": 36.48,
-          "vol_ratio": 0.44
+          "last": 179.18,
+          "change": 40.07,
+          "vol_ratio": 0.43
         },
         {
-          "ticker": "MRVL",
-          "name": "Marvell Technology",
-          "last": 161.53,
-          "change": 32.1,
-          "vol_ratio": 0.9
+          "ticker": "CSCO",
+          "name": "Cisco Systems",
+          "last": 131.09,
+          "change": 35.42,
+          "vol_ratio": 1.41
+        },
+        {
+          "ticker": "APP",
+          "name": "AppLovin",
+          "last": 496.49,
+          "change": 32.78,
+          "vol_ratio": 0.69
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies",
+          "last": 207.83,
+          "change": 30.42,
+          "vol_ratio": 0.92
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "last": 399.65,
+          "change": 27.69,
+          "vol_ratio": 0.51
+        },
+        {
+          "ticker": "ZS",
+          "name": "Zscaler",
+          "last": 287.24,
+          "change": 25.3,
+          "vol_ratio": 0.3
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "last": 257.07,
+          "change": 23.02,
+          "vol_ratio": 0.45
         },
         {
           "ticker": "META",
           "name": "Meta Platforms",
-          "last": 732.04,
-          "change": 30.63,
-          "vol_ratio": 0.78
-        },
-        {
-          "ticker": "MU",
-          "name": "Micron Technology",
-          "last": 773.92,
-          "change": 30.18,
-          "vol_ratio": 0.71
+          "last": 730.22,
+          "change": 22.29,
+          "vol_ratio": 0.54
         }
       ],
       "losers": [
         {
-          "ticker": "LULU",
-          "name": "Lululemon Athletica",
-          "last": 91.71,
-          "change": -10.63,
-          "vol_ratio": 0.86
-        },
-        {
           "ticker": "ADSK",
           "name": "Autodesk",
-          "last": 220.12,
-          "change": -9.96,
-          "vol_ratio": 1.05
+          "last": 215.8,
+          "change": -15.48,
+          "vol_ratio": 0.52
         },
         {
-          "ticker": "ROST",
-          "name": "Ross Stores",
-          "last": 194.58,
-          "change": -8.64,
-          "vol_ratio": 0.78
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "last": 140.81,
+          "change": -14.55,
+          "vol_ratio": 0.7
         },
         {
-          "ticker": "KDP",
-          "name": "Keurig Dr Pepper",
-          "last": 32.81,
-          "change": -5.83,
-          "vol_ratio": 0.84
+          "ticker": "LRCX",
+          "name": "Lam Research",
+          "last": 181.28,
+          "change": -13.44,
+          "vol_ratio": 0.67
         },
         {
-          "ticker": "MDLZ",
-          "name": "Mondelez International",
-          "last": 62.66,
-          "change": -5.46,
-          "vol_ratio": 0.88
-        },
-        {
-          "ticker": "ADBE",
-          "name": "Adobe",
-          "last": 205.89,
-          "change": -5.43,
-          "vol_ratio": 0.64
-        },
-        {
-          "ticker": "KHC",
-          "name": "Kraft Heinz",
-          "last": 23.64,
-          "change": -5.41,
-          "vol_ratio": 0.79
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "last": 302.12,
+          "change": -12.9,
+          "vol_ratio": 0.7
         },
         {
           "ticker": "TEAM",
           "name": "Atlassian",
-          "last": 127.43,
-          "change": -5.36,
+          "last": 125.33,
+          "change": -10.21,
+          "vol_ratio": 0.62
+        },
+        {
+          "ticker": "ROST",
+          "name": "Ross Stores",
+          "last": 196.16,
+          "change": -9.42,
+          "vol_ratio": 0.46
+        },
+        {
+          "ticker": "LULU",
+          "name": "Lululemon Athletica",
+          "last": 95.47,
+          "change": -8.75,
+          "vol_ratio": 0.86
+        },
+        {
+          "ticker": "ADBE",
+          "name": "Adobe",
+          "last": 205.06,
+          "change": -8.45,
           "vol_ratio": 0.55
         },
         {
-          "ticker": "MSFT",
-          "name": "Microsoft",
-          "last": 458.91,
-          "change": -5.29,
-          "vol_ratio": 0.62
+          "ticker": "CDNS",
+          "name": "Cadence Design Systems",
+          "last": 278.68,
+          "change": -8.37,
+          "vol_ratio": 0.95
         },
         {
           "ticker": "WDAY",
           "name": "Workday",
-          "last": 165.3,
-          "change": -5.28,
-          "vol_ratio": 0.64
+          "last": 162.77,
+          "change": -7.56,
+          "vol_ratio": 0.65
         }
       ]
     },
@@ -2219,144 +2219,144 @@
         {
           "ticker": "APP",
           "name": "AppLovin",
-          "last": 497.6,
-          "change": 51.37,
-          "vol_ratio": 0.83
+          "last": 496.49,
+          "change": 57.49,
+          "vol_ratio": 0.69
         },
         {
           "ticker": "CHTR",
           "name": "Charter Communications",
-          "last": 175.69,
-          "change": 49.83,
-          "vol_ratio": 0.44
+          "last": 179.18,
+          "change": 53.66,
+          "vol_ratio": 0.43
         },
         {
           "ticker": "IDXX",
           "name": "IDEXX Laboratories",
-          "last": 724.95,
-          "change": 39.01,
-          "vol_ratio": 0.64
+          "last": 724.43,
+          "change": 38.77,
+          "vol_ratio": 0.57
         },
         {
           "ticker": "ZS",
           "name": "Zscaler",
-          "last": 282.74,
-          "change": 34.52,
-          "vol_ratio": 0.31
-        },
-        {
-          "ticker": "PANW",
-          "name": "Palo Alto Networks",
-          "last": 492.88,
-          "change": 31.59,
-          "vol_ratio": 0.68
+          "last": 287.24,
+          "change": 33.94,
+          "vol_ratio": 0.3
         },
         {
           "ticker": "REGN",
           "name": "Regeneron Pharmaceuticals",
-          "last": 1032.19,
-          "change": 28.53,
-          "vol_ratio": 0.67
+          "last": 1043.34,
+          "change": 30.25,
+          "vol_ratio": 0.41
         },
         {
           "ticker": "CDW",
           "name": "CDW Corp",
-          "last": 183.18,
-          "change": 24.77,
-          "vol_ratio": 0.53
+          "last": 184.87,
+          "change": 27.01,
+          "vol_ratio": 0.45
         },
         {
-          "ticker": "ROP",
-          "name": "Roper Technologies",
-          "last": 452.82,
-          "change": 24.77,
-          "vol_ratio": 0.6
-        },
-        {
-          "ticker": "CSCO",
-          "name": "Cisco Systems",
-          "last": 130.62,
-          "change": 23.19,
-          "vol_ratio": 0.9
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "last": 496.6,
+          "change": 26.26,
+          "vol_ratio": 0.5
         },
         {
           "ticker": "VRSK",
           "name": "Verisk Analytics",
-          "last": 210.65,
-          "change": 22.8,
-          "vol_ratio": 1.04
+          "last": 212.48,
+          "change": 23.97,
+          "vol_ratio": 0.43
+        },
+        {
+          "ticker": "CSCO",
+          "name": "Cisco Systems",
+          "last": 131.09,
+          "change": 23.65,
+          "vol_ratio": 1.41
+        },
+        {
+          "ticker": "ABNB",
+          "name": "Airbnb",
+          "last": 183.6,
+          "change": 22.74,
+          "vol_ratio": 0.49
         }
       ],
       "losers": [
         {
           "ticker": "INTC",
           "name": "Intel",
-          "last": 56.87,
-          "change": -54.09,
-          "vol_ratio": 0.86
+          "last": 58.0,
+          "change": -52.69,
+          "vol_ratio": 0.64
         },
         {
           "ticker": "ARM",
           "name": "Arm Holdings",
-          "last": 187.13,
-          "change": -43.84,
-          "vol_ratio": 0.9
+          "last": 187.6,
+          "change": -43.59,
+          "vol_ratio": 0.62
         },
         {
           "ticker": "LRCX",
           "name": "Lam Research",
-          "last": 180.08,
-          "change": -41.93,
-          "vol_ratio": 0.88
+          "last": 181.28,
+          "change": -40.91,
+          "vol_ratio": 0.67
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "last": 134.93,
-          "change": -40.95,
-          "vol_ratio": 0.66
+          "last": 140.81,
+          "change": -37.46,
+          "vol_ratio": 0.7
         },
         {
           "ticker": "MRVL",
           "name": "Marvell Technology",
-          "last": 161.53,
-          "change": -38.42,
-          "vol_ratio": 0.9
+          "last": 164.58,
+          "change": -36.9,
+          "vol_ratio": 0.44
         },
         {
           "ticker": "AMAT",
           "name": "Applied Materials",
-          "last": 299.95,
-          "change": -36.42,
-          "vol_ratio": 0.83
+          "last": 302.12,
+          "change": -36.22,
+          "vol_ratio": 0.7
         },
         {
           "ticker": "TEAM",
           "name": "Atlassian",
-          "last": 127.43,
-          "change": -32.45,
-          "vol_ratio": 0.55
+          "last": 125.33,
+          "change": -35.75,
+          "vol_ratio": 0.62
         },
         {
           "ticker": "MU",
           "name": "Micron Technology",
-          "last": 773.92,
-          "change": -29.39,
-          "vol_ratio": 0.71
+          "last": 771.03,
+          "change": -28.06,
+          "vol_ratio": 0.58
         },
         {
           "ticker": "KLAC",
           "name": "KLA Corp",
-          "last": 138.4,
-          "change": -26.4,
-          "vol_ratio": 0.91
+          "last": 140.57,
+          "change": -25.06,
+          "vol_ratio": 0.47
         },
         {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices",
-          "last": 475.64,
-          "change": -23.75,
-          "vol_ratio": 0.83
+          "ticker": "DDOG",
+          "name": "Datadog",
+          "last": 195.2,
+          "change": -22.38,
+          "vol_ratio": 0.35
         }
       ]
     },
@@ -2365,144 +2365,144 @@
         {
           "ticker": "MU",
           "name": "Micron Technology",
-          "last": 773.92,
-          "change": 171.36,
-          "vol_ratio": 0.71
+          "last": 771.03,
+          "change": 170.35,
+          "vol_ratio": 0.58
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
-          "last": 492.88,
-          "change": 167.58,
-          "vol_ratio": 0.68
+          "last": 496.6,
+          "change": 169.6,
+          "vol_ratio": 0.5
         },
         {
           "ticker": "FTNT",
           "name": "Fortinet",
-          "last": 196.73,
-          "change": 147.74,
-          "vol_ratio": 0.66
+          "last": 199.41,
+          "change": 151.11,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices",
-          "last": 475.64,
-          "change": 122.1,
-          "vol_ratio": 0.83
+          "last": 487.62,
+          "change": 127.69,
+          "vol_ratio": 0.55
         },
         {
           "ticker": "CRWD",
           "name": "CrowdStrike",
-          "last": 253.46,
-          "change": 116.28,
-          "vol_ratio": 0.49
+          "last": 257.07,
+          "change": 119.36,
+          "vol_ratio": 0.45
         },
         {
           "ticker": "MRVL",
           "name": "Marvell Technology",
-          "last": 161.53,
-          "change": 90.4,
-          "vol_ratio": 0.9
+          "last": 164.58,
+          "change": 94.0,
+          "vol_ratio": 0.44
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems",
-          "last": 130.62,
-          "change": 72.71,
-          "vol_ratio": 0.9
+          "last": 131.09,
+          "change": 73.33,
+          "vol_ratio": 1.41
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments",
-          "last": 291.86,
-          "change": 71.89,
-          "vol_ratio": 0.65
+          "last": 293.7,
+          "change": 72.98,
+          "vol_ratio": 0.48
         },
         {
           "ticker": "ARM",
           "name": "Arm Holdings",
-          "last": 187.13,
-          "change": 71.19,
-          "vol_ratio": 0.9
+          "last": 187.6,
+          "change": 71.62,
+          "vol_ratio": 0.62
         },
         {
           "ticker": "INTC",
           "name": "Intel",
-          "last": 56.87,
-          "change": 54.12,
-          "vol_ratio": 0.86
+          "last": 58.0,
+          "change": 57.18,
+          "vol_ratio": 0.64
         }
       ],
       "losers": [
         {
           "ticker": "TTD",
           "name": "The Trade Desk",
-          "last": 15.43,
-          "change": -59.35,
-          "vol_ratio": 0.82
+          "last": 15.02,
+          "change": -60.43,
+          "vol_ratio": 1.0
         },
         {
           "ticker": "INTU",
           "name": "Intuit",
-          "last": 278.02,
-          "change": -57.44,
-          "vol_ratio": 0.98
+          "last": 279.0,
+          "change": -57.29,
+          "vol_ratio": 0.65
         },
         {
           "ticker": "LULU",
           "name": "Lululemon Athletica",
-          "last": 91.71,
-          "change": -55.87,
+          "last": 95.47,
+          "change": -54.06,
           "vol_ratio": 0.86
         },
         {
           "ticker": "CSGP",
           "name": "CoStar Group",
-          "last": 32.15,
-          "change": -52.19,
-          "vol_ratio": 0.85
+          "last": 31.36,
+          "change": -53.36,
+          "vol_ratio": 0.74
         },
         {
           "ticker": "ADBE",
           "name": "Adobe",
-          "last": 205.89,
-          "change": -41.17,
-          "vol_ratio": 0.64
+          "last": 205.06,
+          "change": -41.41,
+          "vol_ratio": 0.55
         },
         {
           "ticker": "NFLX",
           "name": "Netflix",
-          "last": 63.2,
-          "change": -32.59,
-          "vol_ratio": 0.85
+          "last": 64.75,
+          "change": -30.94,
+          "vol_ratio": 0.84
         },
         {
           "ticker": "BKNG",
           "name": "Booking Holdings",
-          "last": 152.83,
-          "change": -27.94,
-          "vol_ratio": 0.49
+          "last": 151.22,
+          "change": -28.7,
+          "vol_ratio": 0.59
         },
         {
-          "ticker": "NVDA",
-          "name": "NVIDIA",
-          "last": 134.93,
-          "change": -27.37,
-          "vol_ratio": 0.66
-        },
-        {
-          "ticker": "APP",
-          "name": "AppLovin",
-          "last": 497.6,
-          "change": -26.15,
-          "vol_ratio": 0.83
+          "ticker": "ADSK",
+          "name": "Autodesk",
+          "last": 215.8,
+          "change": -27.1,
+          "vol_ratio": 0.52
         },
         {
           "ticker": "CTSH",
           "name": "Cognizant",
-          "last": 60.05,
-          "change": -25.96,
-          "vol_ratio": 0.7
+          "last": 59.72,
+          "change": -26.36,
+          "vol_ratio": 0.97
+        },
+        {
+          "ticker": "APP",
+          "name": "AppLovin",
+          "last": 496.49,
+          "change": -26.32,
+          "vol_ratio": 0.69
         }
       ]
     },
@@ -2511,167 +2511,207 @@
         {
           "ticker": "MU",
           "name": "Micron Technology",
-          "last": 773.92,
-          "change": 180.13,
-          "vol_ratio": 0.71
+          "last": 771.03,
+          "change": 179.4,
+          "vol_ratio": 0.58
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
-          "last": 492.88,
-          "change": 160.11,
-          "vol_ratio": 0.68
+          "last": 496.6,
+          "change": 163.98,
+          "vol_ratio": 0.5
         },
         {
           "ticker": "FTNT",
           "name": "Fortinet",
-          "last": 196.73,
-          "change": 140.68,
-          "vol_ratio": 0.66
+          "last": 199.41,
+          "change": 147.22,
+          "vol_ratio": 0.51
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices",
-          "last": 475.64,
-          "change": 121.28,
-          "vol_ratio": 0.83
+          "last": 487.62,
+          "change": 126.91,
+          "vol_ratio": 0.55
         },
         {
           "ticker": "CRWD",
           "name": "CrowdStrike",
-          "last": 253.46,
-          "change": 109.84,
-          "vol_ratio": 0.49
+          "last": 257.07,
+          "change": 114.74,
+          "vol_ratio": 0.45
         },
         {
           "ticker": "MRVL",
           "name": "Marvell Technology",
-          "last": 161.53,
-          "change": 90.8,
-          "vol_ratio": 0.9
+          "last": 164.58,
+          "change": 88.02,
+          "vol_ratio": 0.44
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems",
-          "last": 130.62,
-          "change": 70.32,
-          "vol_ratio": 0.9
+          "last": 131.09,
+          "change": 71.13,
+          "vol_ratio": 1.41
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments",
-          "last": 291.86,
-          "change": 66.77,
-          "vol_ratio": 0.65
+          "last": 293.7,
+          "change": 69.47,
+          "vol_ratio": 0.48
         },
         {
           "ticker": "ARM",
           "name": "Arm Holdings",
-          "last": 187.13,
-          "change": 65.18,
-          "vol_ratio": 0.9
+          "last": 187.6,
+          "change": 67.47,
+          "vol_ratio": 0.62
         },
         {
           "ticker": "INTC",
           "name": "Intel",
-          "last": 56.87,
-          "change": 56.37,
-          "vol_ratio": 0.86
+          "last": 58.0,
+          "change": 59.56,
+          "vol_ratio": 0.64
         }
       ],
       "losers": [
         {
           "ticker": "TTD",
           "name": "The Trade Desk",
-          "last": 15.43,
-          "change": -58.62,
-          "vol_ratio": 0.82
+          "last": 15.02,
+          "change": -59.88,
+          "vol_ratio": 1.0
         },
         {
           "ticker": "INTU",
           "name": "Intuit",
-          "last": 278.02,
-          "change": -58.24,
-          "vol_ratio": 0.98
+          "last": 279.0,
+          "change": -58.03,
+          "vol_ratio": 0.65
         },
         {
           "ticker": "LULU",
           "name": "Lululemon Athletica",
-          "last": 91.71,
-          "change": -56.82,
+          "last": 95.47,
+          "change": -55.11,
           "vol_ratio": 0.86
         },
         {
           "ticker": "CSGP",
           "name": "CoStar Group",
-          "last": 32.15,
-          "change": -51.73,
-          "vol_ratio": 0.85
+          "last": 31.36,
+          "change": -52.94,
+          "vol_ratio": 0.74
         },
         {
           "ticker": "ADBE",
           "name": "Adobe",
-          "last": 205.89,
-          "change": -42.41,
-          "vol_ratio": 0.64
-        },
-        {
-          "ticker": "NFLX",
-          "name": "Netflix",
-          "last": 63.2,
-          "change": -32.21,
-          "vol_ratio": 0.85
+          "last": 205.06,
+          "change": -41.81,
+          "vol_ratio": 0.55
         },
         {
           "ticker": "APP",
           "name": "AppLovin",
-          "last": 497.6,
-          "change": -32.17,
-          "vol_ratio": 0.83
+          "last": 496.49,
+          "change": -31.84,
+          "vol_ratio": 0.69
+        },
+        {
+          "ticker": "NFLX",
+          "name": "Netflix",
+          "last": 64.75,
+          "change": -30.75,
+          "vol_ratio": 0.84
         },
         {
           "ticker": "BKNG",
           "name": "Booking Holdings",
-          "last": 152.83,
-          "change": -28.63,
-          "vol_ratio": 0.49
+          "last": 151.22,
+          "change": -29.8,
+          "vol_ratio": 0.59
         },
         {
           "ticker": "CTSH",
           "name": "Cognizant",
-          "last": 60.05,
-          "change": -27.88,
-          "vol_ratio": 0.7
+          "last": 59.72,
+          "change": -28.25,
+          "vol_ratio": 0.97
         },
         {
           "ticker": "ADSK",
           "name": "Autodesk",
-          "last": 220.12,
-          "change": -26.74,
-          "vol_ratio": 1.05
+          "last": 215.8,
+          "change": -27.48,
+          "vol_ratio": 0.52
         }
       ]
     }
   },
   "movers_note": {
-    "CSGP": [
+    "LULU": [
       {
-        "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-22T15:57:53Z",
-        "url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/"
+        "title": "Lululemon Is Exiting Footwear. These 2 Shoe Stocks Could Pick Up the Slack.",
+        "publisher": "Motley Fool",
+        "published": "2026-12-24T17:02:02Z",
+        "url": "https://www.fool.com/investing/2026/12/24/lululemon-is-exiting-footwear-these-2-shoe-stocks-could-pick-up-the-slack/"
       },
       {
-        "title": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-22T04:30:57Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html"
+        "title": "How Does Nike Stock Do In A Market Crash?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:25:12Z",
+        "url": "https://www.trefis.com/stock/nke/articles/638427/how-does-nike-stock-do-in-a-market-crash/2026-12-24"
       },
       {
-        "title": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
+        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-24T13:00:00Z",
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+      }
+    ],
+    "NFLX": [
+      {
+        "title": "Everything that's gone wrong for Netflix this year",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-24T16:51:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html"
+      },
+      {
+        "title": "Is Netflix Stock Cheap Right Now?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-24T20:11:01Z",
+        "url": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/"
+      },
+      {
+        "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+        "publisher": "TheStreet",
+        "published": "2026-12-24T17:33:00Z",
+        "url": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington"
+      }
+    ],
+    "FTNT": [
+      {
+        "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam \u2014 FTNT, PANW Scale New Peaks",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T17:33:07Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN"
+      },
+      {
+        "title": "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
         "publisher": "Simply Wall St.",
-        "published": "2026-12-15T23:19:25Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/costar-group-csgp-stock-looks-231925693.html"
+        "published": "2026-12-24T17:09:41Z",
+        "url": "https://finance.yahoo.com/technology/articles/fortinet-ftnt-adds-enterprise-dlp-170941667.html"
+      },
+      {
+        "title": "What Next For Synopsys Stock After The Drop?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T14:32:43Z",
+        "url": "https://www.trefis.com/stock/snps/articles/638049/what-next-for-synopsys-stock-after-the-drop/2026-12-24"
       }
     ],
     "CPRT": [
@@ -2694,327 +2734,273 @@
         "url": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/"
       }
     ],
-    "FTNT": [
+    "ISRG": [
       {
-        "title": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
-        "publisher": "Zacks",
-        "published": "2026-12-23T22:32:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-reaching-highs-223200916.html"
-      },
-      {
-        "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
-        "publisher": "Stocktwits",
-        "published": "2026-12-23T06:17:25Z",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx"
-      },
-      {
-        "title": "What You Really Own In The HACK Cybersecurity ETF",
+        "title": "Can SYK Stock Bounce 50% After Its Latest Drop?",
         "publisher": "Trefis",
-        "published": "2026-12-22T20:27:08Z",
-        "url": "https://www.trefis.com/stock/hack/articles/637680/what-you-really-own-in-the-hack-cybersecurity-etf/2026-12-22"
+        "published": "2026-12-24T17:06:07Z",
+        "url": "https://www.trefis.com/stock/syk/articles/638230/can-syk-stock-bounce-50-after-its-latest-drop/2026-12-24"
+      },
+      {
+        "title": "Are You Sure You Understand JNJ Stock's Risk?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:30:16Z",
+        "url": "https://www.trefis.com/stock/jnj/articles/638229/are-you-sure-you-understand-jnj-stock-s-risk/2026-12-24"
+      },
+      {
+        "title": "Compass Pathways' COMP360 NDA Wins FDA Acceptance for Priority Review",
+        "publisher": "Zacks",
+        "published": "2026-12-24T11:43:00Z",
+        "url": "https://finance.yahoo.com/healthcare/articles/compass-pathways-comp360-nda-wins-114300481.html"
       }
     ],
     "MELI": [
       {
-        "title": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
+        "title": "Is Now the Time to Buy MercadoLibre Stock?",
         "publisher": "Motley Fool",
-        "published": "2026-12-23T21:20:02Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/gamestop-vs-mercadolibre-which-stock-is-a-better-buy-for-2027/"
+        "published": "2026-12-24T17:46:02Z",
+        "url": "https://www.fool.com/investing/2026/12/24/is-now-the-time-to-buy-mercadolibre-stock/"
       },
       {
-        "title": "Loan Book Risks Might Change The Case For Investing In MercadoLibre Stock (MELI)",
+        "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T15:33:37Z",
+        "url": "https://247wallst.com/investing/2026/12/24/10000-in-amazon-stock-vs-10000-in-meli-which-could-be-worth-more-by-2030/"
+      },
+      {
+        "title": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
         "publisher": "Simply Wall St.",
-        "published": "2026-12-23T17:11:51Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/loan-book-risks-might-change-171151667.html"
-      },
-      {
-        "title": "The Ultimate Growth Stock to Buy and Hold Through 2030",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T17:05:01Z",
-        "url": "https://www.fool.com/investing/2026/12/23/ultimate-growth-stock-to-buy-and-hold-through-2030-meli/"
+        "published": "2026-12-24T12:37:24Z",
+        "url": "https://finance.yahoo.com/small-business/articles/e-commerce-digital-transformation-reshapes-123724152.html"
       }
     ],
-    "ISRG": [
+    "MCHP": [
       {
-        "title": "Here is What to Know Beyond Why Intuitive Surgical, Inc. (ISRG) is a Trending Stock",
-        "publisher": "Zacks",
-        "published": "2026-12-23T13:00:03Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-intuitive-surgical-130003566.html"
+        "title": "Insiders Make $1 Million+ Bets on These 2 Beaten-Down \u2018Strong Buy\u2019 Stocks",
+        "publisher": "TipRanks",
+        "published": "2026-12-24T19:00:25Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/insiders-1-million-bets-2-190025299.html"
       },
       {
-        "title": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
-        "publisher": "Zacks",
-        "published": "2026-12-22T12:33:00Z",
-        "url": "https://finance.yahoo.com/healthcare/articles/intuitive-surgical-vs-zimmer-biomet-123300184.html"
+        "title": "Lattice Semiconductor Is \u201cGuiding to 60% Growth\u201d With Backlog Into 2028, per Josh Brown. Time to Buy?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T02:52:42Z",
+        "url": "https://www.tikr.com/blog/lattice-semiconductor-is-guiding-to-60-growth-with-backlog-into-2028-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261224-2244phv3"
       },
       {
-        "title": "ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?",
-        "publisher": "Zacks",
-        "published": "2026-12-21T13:06:00Z",
-        "url": "https://finance.yahoo.com/healthcare/articles/isrg-invests-ai-digital-surgery-130600835.html"
-      }
-    ],
-    "AMZN": [
-      {
-        "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
-        "publisher": "Yahoo Finance",
-        "published": "2026-12-23T17:27:44Z",
-        "url": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html"
-      },
-      {
-        "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-        "publisher": "Yahoo Finance",
-        "published": "2026-12-23T16:39:38Z",
-        "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html"
-      },
-      {
-        "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
-        "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T15:35:37Z",
-        "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html"
+        "title": "Applied Materials Stock: Are You Really Overpaying?",
+        "publisher": "Trefis",
+        "published": "2026-12-22T19:40:03Z",
+        "url": "https://www.trefis.com/stock/amat/articles/637571/applied-materials-stock-are-you-really-overpaying/2026-12-22"
       }
     ],
     "GILD": [
+      {
+        "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:05:00Z",
+        "url": "https://finance.yahoo.com/healthcare/articles/5-big-pharma-stocks-poised-130500969.html"
+      },
+      {
+        "title": "How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T12:20:56Z",
+        "url": "https://www.tikr.com/blog/how-many-shares-of-merck-gilead-sciences-or-amgen-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-gfh2h964"
+      },
       {
         "title": "How Many Shares of Johnson & Johnson, Merck or Gilead Sciences Pay $1,000 a Month in Dividends?",
         "publisher": "TIKR",
         "published": "2026-12-23T16:37:05Z",
         "url": "https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-merck-or-gilead-sciences-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261223-xx2vh37q"
-      },
-      {
-        "title": "What Is Gilead Stock's Biggest Opportunity?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T16:10:07Z",
-        "url": "https://www.trefis.com/stock/gild/articles/637926/what-is-gilead-stock-s-biggest-opportunity/2026-12-23"
-      },
-      {
-        "title": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T13:27:05Z",
-        "url": "https://www.trefis.com/stock/gild/articles/637870/gilead-gild-stock-can-zenddmya-challenge-carvykti/2026-12-23"
       }
     ],
-    "META": [
+    "AMZN": [
       {
-        "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-        "publisher": "Yahoo Finance",
-        "published": "2026-12-23T16:39:38Z",
-        "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html"
+        "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-24T14:27:56Z",
+        "url": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html"
       },
       {
-        "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T22:45:00Z",
-        "url": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23"
+        "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+        "publisher": "TheStreet",
+        "published": "2026-12-25T00:00:00Z",
+        "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot"
       },
       {
-        "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T22:20:03Z",
-        "url": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/"
+        "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+        "publisher": "TheStreet",
+        "published": "2026-12-24T20:00:00Z",
+        "url": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins"
       }
     ],
-    "NFLX": [
+    "CSGP": [
       {
-        "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T20:17:00Z",
-        "url": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html"
+        "title": "Apartment Values Fall 7.9% as Other CRE Prices Recover",
+        "publisher": "CRE Daily",
+        "published": "2026-12-23T16:01:25Z",
+        "url": "https://www.credaily.com/briefs/apartment-values-fall-7-9-as-other-cre-prices-recover/"
       },
       {
-        "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T18:46:18Z",
-        "url": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html"
-      },
-      {
-        "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+        "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
         "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T18:33:43Z",
-        "url": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/"
-      }
-    ],
-    "GOOG": [
-      {
-        "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-        "publisher": "Yahoo Finance",
-        "published": "2026-12-23T16:39:38Z",
-        "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html"
+        "published": "2026-12-22T15:57:53Z",
+        "url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/"
       },
       {
-        "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-        "publisher": "Motley Fool",
-        "published": "2026-12-24T01:20:02Z",
-        "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/"
-      },
-      {
-        "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-        "publisher": "Stocktwits",
-        "published": "2026-12-23T23:39:20Z",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P"
+        "title": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-22T04:30:57Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html"
       }
     ],
     "CDNS": [
       {
-        "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T15:23:53Z",
-        "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
+        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T23:27:17Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM"
       },
       {
-        "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+        "title": "What Next For Synopsys Stock After The Drop?",
         "publisher": "Trefis",
-        "published": "2026-12-23T13:12:36Z",
-        "url": "https://www.trefis.com/stock/cdns/articles/637873/cadence-cdns-stock-down-14-overreaction-after-chip-bill/2026-12-23"
+        "published": "2026-12-24T14:32:43Z",
+        "url": "https://www.trefis.com/stock/snps/articles/638049/what-next-for-synopsys-stock-after-the-drop/2026-12-24"
       },
       {
-        "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-23T13:10:42Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html"
+        "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:14:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html"
       }
     ],
     "SNPS": [
       {
-        "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T20:20:01Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/docusign-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/"
+        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T23:27:17Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM"
       },
       {
-        "title": "Synopsys (SNPS) Launches Sentaurus II For Semiconductor R And D",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-23T20:06:08Z",
-        "url": "https://finance.yahoo.com/technology/articles/synopsys-snps-launches-sentaurus-ii-200608027.html"
-      },
-      {
-        "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T15:23:53Z",
-        "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
-      }
-    ],
-    "KLAC": [
-      {
-        "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:35:27Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html"
-      },
-      {
-        "title": "Why Did Applied Materials Stock Fall?",
+        "title": "Synopsys Stock's Biggest Risk Is AI Itself",
         "publisher": "Trefis",
-        "published": "2026-12-23T19:10:04Z",
-        "url": "https://www.trefis.com/stock/amat/articles/638082/why-did-applied-materials-stock-fall-2/2026-12-23"
+        "published": "2026-12-24T16:35:28Z",
+        "url": "https://www.trefis.com/stock/snps/articles/638430/synopsys-stock-s-biggest-risk-is-ai-itself/2026-12-24"
       },
       {
-        "title": "Tightening China Export Restrictions and Geopolitical Friction Pressured KLA Corporation (KLAC) in Q3",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T19:05:52Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tightening-china-export-restrictions-geopolitical-190552014.html"
+        "title": "What Next For Synopsys Stock After The Drop?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T14:32:43Z",
+        "url": "https://www.trefis.com/stock/snps/articles/638049/what-next-for-synopsys-stock-after-the-drop/2026-12-24"
       }
     ],
     "LRCX": [
       {
-        "title": "Why Lam Research (LRCX) Is Back In The Spotlight",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-24T01:09:06Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-lam-research-lrcx-back-010906334.html"
+        "title": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says \u201cI\u2019m Going to Sign It\u201d",
+        "publisher": "TIKR",
+        "published": "2026-12-24T23:14:19Z",
+        "url": "https://www.tikr.com/blog/usa-rare-earth-soars-6-on-chip-bill-pledge-trump-says-im-going-to-sign-it?ref=yahoofinance&tlnk=yf-261224-c72jqfp2"
       },
       {
-        "title": "How One $43 Lam Research (LRCX) Dividend Grew to $673",
+        "title": "Lam Research (LRCX) Stock Slides as Market Rises: Facts to Know Before You Trade",
+        "publisher": "Zacks",
+        "published": "2026-12-24T21:45:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-stock-slides-214503392.html"
+      },
+      {
+        "title": "Lam Research (LRCX) Pressured by Reassessment of AI Infrastructure Spending Pace",
         "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:37:07Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/one-43-lam-research-lrcx-233707224.html"
+        "published": "2026-12-24T16:35:13Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/lam-research-lrcx-pressured-reassessment-163513626.html"
+      }
+    ],
+    "KLAC": [
+      {
+        "title": "Profit-Taking and Elevated Expectations Weighed on KLA Corp. (KLAC)",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-24T16:16:47Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/profit-taking-elevated-expectations-weighed-161647432.html"
       },
       {
-        "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T21:53:46Z",
-        "url": "https://www.trefis.com/stock/lrcx/articles/637938/how-far-can-lam-research-stock-crash-by-2027/2026-12-23"
+        "title": "Did Export Curbs Just Shift KLA's (KLAC) Investment Narrative?",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T15:10:25Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/did-export-curbs-just-shift-151025063.html"
+      },
+      {
+        "title": "Teradyne Expands Memory Test Portfolio: Can it Beat KLAC & COHU?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:53:00Z",
+        "url": "https://finance.yahoo.com/technology/articles/teradyne-expands-memory-test-portfolio-135300051.html"
       }
     ],
     "AMAT": [
       {
-        "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:30:46Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html"
-      },
-      {
-        "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T21:53:46Z",
-        "url": "https://www.trefis.com/stock/lrcx/articles/637938/how-far-can-lam-research-stock-crash-by-2027/2026-12-23"
-      },
-      {
-        "title": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside",
+        "title": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says \u201cI\u2019m Going to Sign It\u201d",
         "publisher": "TIKR",
-        "published": "2026-12-23T20:08:51Z",
-        "url": "https://www.tikr.com/blog/mizuho-cut-its-lam-research-target-to-275-from-360-it-still-sees-53-upside?ref=yahoofinance&tlnk=yf-261223-qm4rg67g"
+        "published": "2026-12-24T23:14:19Z",
+        "url": "https://www.tikr.com/blog/usa-rare-earth-soars-6-on-chip-bill-pledge-trump-says-im-going-to-sign-it?ref=yahoofinance&tlnk=yf-261224-c72jqfp2"
+      },
+      {
+        "title": "Applied Materials (AMAT), What Is Behind The Latest Attention?",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T21:09:42Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-behind-latest-210942764.html"
+      },
+      {
+        "title": "Trump\u2019s Team Extends the China Trade Truce to July 10, 2027. That\u2019s Six More Months of Relief for PDD and Alibaba",
+        "publisher": "TIKR",
+        "published": "2026-12-24T17:14:50Z",
+        "url": "https://www.tikr.com/blog/trumps-team-extends-the-china-trade-truce-to-july-10-2027-thats-six-more-months-of-relief-for-pdd-and-alibaba?ref=yahoofinance&tlnk=yf-261224-r5c5xr4r"
       }
     ],
     "MRVL": [
       {
-        "title": "What Is Driving Cerebras Stock?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T18:40:08Z",
-        "url": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23"
+        "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T22:36:22Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
       },
       {
-        "title": "Why Did Marvell Stock Fall On Tuesday?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T18:10:04Z",
-        "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23"
+        "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+        "publisher": "Zacks",
+        "published": "2026-12-24T19:00:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html"
       },
       {
-        "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T16:55:09Z",
-        "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/"
+        "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
+        "publisher": "Zacks",
+        "published": "2026-12-24T18:31:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html"
       }
     ],
     "AMD": [
       {
-        "title": "Which cheap chip stocks are winning out",
-        "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T18:15:22Z",
-        "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
-      },
-      {
-        "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+        "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
         "publisher": "Motley Fool",
-        "published": "2026-12-23T23:10:10Z",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+        "published": "2026-12-24T22:24:47Z",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
       },
       {
-        "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T21:18:14Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html"
-      }
-    ],
-    "ASML": [
-      {
-        "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:32:01Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html"
+        "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+        "publisher": "TheStreet",
+        "published": "2026-12-24T22:17:00Z",
+        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning"
       },
       {
-        "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T21:15:59Z",
-        "url": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html"
-      },
-      {
-        "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-        "publisher": "MT Newswires",
-        "published": "2026-12-23T20:53:51Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205351057.html"
+        "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+        "publisher": "Reuters",
+        "published": "2026-12-24T21:48:42Z",
+        "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html"
       }
     ],
     "GFS": [
+      {
+        "title": "3 Chip Stocks With Real Exposure to US Fab Onshoring",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T09:12:29Z",
+        "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-real-exposure-091229158.html"
+      },
       {
         "title": "Baird Picked Seagate and GlobalFoundries for 2027. Hard Drives Look Like the Safer Shortage",
         "publisher": "TIKR",
@@ -3026,252 +3012,246 @@
         "publisher": "24/7 Wall St.",
         "published": "2026-12-23T12:45:41Z",
         "url": "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/"
-      },
-      {
-        "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate",
-        "publisher": "Stocktwits",
-        "published": "2026-12-23T07:42:00Z",
-        "url": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec"
       }
     ],
-    "ON": [
+    "ASML": [
       {
-        "title": "ON Semiconductor Corp. (ON) Dips More Than Broader Market: What You Should Know",
-        "publisher": "Zacks",
-        "published": "2026-12-22T22:00:04Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-corp-dips-more-broader-220004102.html"
+        "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+        "publisher": "Reuters",
+        "published": "2026-12-24T21:48:42Z",
+        "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html"
       },
       {
-        "title": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-22T21:12:40Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-put-us-211240150.html"
-      },
-      {
-        "title": "Did Texas Instruments' Sales Really Earn Its Stock's Rise?",
-        "publisher": "Trefis",
-        "published": "2026-12-22T20:20:03Z",
-        "url": "https://www.trefis.com/stock/txn/articles/637594/did-texas-instruments-sales-really-earn-its-stock-s-rise/2026-12-22"
-      }
-    ],
-    "ARM": [
-      {
-        "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has \u2018Great Opportunity\u2019 In Chips",
-        "publisher": "Stocktwits",
-        "published": "2026-12-23T13:10:43Z",
-        "url": "https://stocktwits.com/news-articles/markets/equity/softbank-ceo-masayoshi-son-sees-ai-industry-growing-50-fold-by-2040-says-arm-holdings-has-great-opportunity-in-chips/cNdKnK3Rae1"
-      },
-      {
-        "title": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
+        "title": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China",
         "publisher": "GuruFocus.com",
-        "published": "2026-12-22T20:12:16Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html"
+        "published": "2026-12-24T17:37:30Z",
+        "url": "https://finance.yahoo.com/technology/articles/asml-plans-lobbying-blitz-protect-173730419.html"
       },
       {
-        "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-        "publisher": "TIKR",
-        "published": "2026-12-22T18:18:04Z",
-        "url": "https://www.tikr.com/blog/ionq-sinks-10-as-u-s-ai-chip-export-bill-drags-quantum-stocks-lower?ref=yahoofinance&tlnk=yf-261222-vj9q59p5"
-      }
-    ],
-    "MCHP": [
-      {
-        "title": "Applied Materials Stock: Are You Really Overpaying?",
-        "publisher": "Trefis",
-        "published": "2026-12-22T19:40:03Z",
-        "url": "https://www.trefis.com/stock/amat/articles/637571/applied-materials-stock-are-you-really-overpaying/2026-12-22"
-      },
-      {
-        "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-        "publisher": "Zacks",
-        "published": "2026-12-22T15:57:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html"
-      },
-      {
-        "title": "Microchip Technology Is 39% Below Its High. Its CEO Just Bought $2 Million of Stock. Should You Buy Too?",
-        "publisher": "TIKR",
-        "published": "2026-12-22T11:44:21Z",
-        "url": "https://www.tikr.com/blog/microchip-technology-is-39-below-its-high-its-ceo-just-bought-2-million-of-stock-should-you-buy-too?ref=yahoofinance&tlnk=yf-261222-qxqf226q"
-      }
-    ],
-    "PLTR": [
-      {
-        "title": "Is Buying Commvault Stock Near A High A Mistake?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T20:55:03Z",
-        "url": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23"
-      },
-      {
-        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-        "publisher": "Schaeffer's Investment Research",
-        "published": "2026-12-23T20:48:42Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html"
-      },
-      {
-        "title": "Cathie Wood\u2019s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-        "publisher": "TipRanks",
-        "published": "2026-12-23T20:42:42Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html"
-      }
-    ],
-    "CEG": [
-      {
-        "title": "America\u2019s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.",
+        "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It",
         "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T16:45:49Z",
-        "url": "https://247wallst.com/investing/2026/12/23/americas-largest-power-grid-is-short-the-equivalent-of-16-nuclear-reactors-rolling-blackouts-could-begin-in-2027/"
-      },
-      {
-        "title": "Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?",
-        "publisher": "TIKR",
-        "published": "2026-12-23T16:21:21Z",
-        "url": "https://www.tikr.com/blog/constellation-energy-just-gained-15-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6vj5v9hw"
-      },
-      {
-        "title": "BMO Raises Its Vistra Target to $201. Is It Still Too Low?",
-        "publisher": "TIKR",
-        "published": "2026-12-23T13:37:19Z",
-        "url": "https://www.tikr.com/blog/bmo-raises-its-vistra-target-to-201-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-ccm66fjp"
+        "published": "2026-12-24T14:40:00Z",
+        "url": "https://247wallst.com/investing/2026/12/24/trump-secures-6-month-china-trade-truce-congress-may-have-already-ruined-it/"
       }
     ],
-    "APP": [
+    "MU": [
       {
-        "title": "AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T12:18:14Z",
-        "url": "https://finance.yahoo.com/media-advertising/articles/applovin-acquire-criteo-1-5-121814702.html"
+        "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-24T18:29:18Z",
+        "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html"
       },
       {
-        "title": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
-        "publisher": "TIKR",
-        "published": "2026-12-23T03:41:45Z",
-        "url": "https://www.tikr.com/blog/applovin-just-gained-15-in-a-week-after-its-criteo-bid-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-mq6vvf6p"
+        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-24T13:00:00Z",
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
       },
       {
-        "title": "5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T00:19:33Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-turned-100-month-001933817.html"
+        "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T22:36:22Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
       }
     ],
     "NVDA": [
       {
-        "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+        "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
         "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T18:44:29Z",
-        "url": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html"
+        "published": "2026-12-24T18:37:27Z",
+        "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html"
       },
       {
-        "title": "Which cheap chip stocks are winning out",
+        "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
         "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T18:15:22Z",
-        "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+        "published": "2026-12-24T18:35:40Z",
+        "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html"
       },
       {
-        "title": "Why Jensen Huang's apology tour doesn't matter",
-        "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T17:57:03Z",
-        "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html"
+        "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-24T18:33:42Z",
+        "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
       }
     ],
-    "TXN": [
+    "PLTR": [
       {
-        "title": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments\u2019 (TXN) Long-Term Thesis",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T18:25:28Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/high-switching-costs-decade-long-182528258.html"
-      },
-      {
-        "title": "Has The Story Under Lattice Stock Run Out?",
+        "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
         "publisher": "Trefis",
-        "published": "2026-12-23T15:40:03Z",
-        "url": "https://www.trefis.com/stock/lscc/articles/637950/has-the-story-under-lattice-stock-run-out/2026-12-23"
+        "published": "2026-12-24T19:45:15Z",
+        "url": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24"
       },
       {
-        "title": "Could You Have Seen Monolithic Power Stock's Run Coming?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T15:30:04Z",
-        "url": "https://www.trefis.com/stock/mpwr/articles/637952/could-you-have-seen-monolithic-power-stock-s-run-coming/2026-12-23"
-      }
-    ],
-    "MDLZ": [
-      {
-        "title": "Is General Mills Stock Still Worth Owning After Earnings?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T00:08:14Z",
-        "url": "https://www.trefis.com/stock/gis/articles/637536/is-general-mills-stock-still-worth-owning-after-earnings/2026-12-22"
-      },
-      {
-        "title": "Oreo Maker Mondelez Bets on Its Next Big Growth Engine",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-18T18:26:23Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oreo-maker-mondelez-bets-next-182623116.html"
-      },
-      {
-        "title": "MDLZ vs. HSY: Which Snacking Stock Offers Better Growth Prospects?",
-        "publisher": "Zacks",
-        "published": "2026-12-18T14:20:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mdlz-vs-hsy-snacking-stock-142000915.html"
-      }
-    ],
-    "AZN": [
-      {
-        "title": "BMY versus AZN: Which Pharma/Biotech Stock Is the Better Buy Now?",
-        "publisher": "Zacks",
-        "published": "2026-12-23T14:38:00Z",
-        "url": "https://finance.yahoo.com/healthcare/articles/bmy-versus-azn-pharma-biotech-143800927.html"
-      },
-      {
-        "title": "AstraZeneca Scraps Volrustomig Development as Pipeline Setbacks Rise",
-        "publisher": "Zacks",
-        "published": "2026-12-23T13:44:00Z",
-        "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-scraps-volrustomig-development-pipeline-134400256.html"
-      },
-      {
-        "title": "MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?",
-        "publisher": "Zacks",
-        "published": "2026-12-23T13:37:00Z",
-        "url": "https://finance.yahoo.com/healthcare/articles/mrk-vs-pfe-drugmaker-holds-133700944.html"
-      }
-    ],
-    "VRTX": [
-      {
-        "title": "AbbVie vs. Vertex Pharmaceuticals: Which Pharma Stock Is a Better Buy for 2027?",
+        "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
         "publisher": "Motley Fool",
-        "published": "2026-12-23T18:50:01Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/abbvie-vs-vertex-pharmaceuticals-which-pharma-stock-is-a-better-buy-for-2027/"
+        "published": "2026-12-24T18:20:02Z",
+        "url": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/"
       },
       {
-        "title": "What Eli Lilly's Worst Falls Did to $500,000",
-        "publisher": "Trefis",
-        "published": "2026-12-23T17:50:12Z",
-        "url": "https://www.trefis.com/stock/lly/articles/638168/what-eli-lilly-s-worst-falls-did-to-500-000/2026-12-23"
-      },
-      {
-        "title": "What Is Gilead Stock's Biggest Opportunity?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T16:10:07Z",
-        "url": "https://www.trefis.com/stock/gild/articles/637926/what-is-gilead-stock-s-biggest-opportunity/2026-12-23"
+        "title": "Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable'",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-24T17:28:24Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-palantir-stock-172824750.html"
       }
     ],
-    "FAST": [
+    "CEG": [
       {
-        "title": "Better Dividend Stock for Retirees: UPS vs. Fastenal",
+        "title": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
         "publisher": "TIKR",
-        "published": "2026-12-19T19:37:34Z",
-        "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-fastenal?ref=yahoofinancedividend&tlnk=yf-261219-rrr5xg67"
+        "published": "2026-12-24T17:36:14Z",
+        "url": "https://www.tikr.com/blog/oklo-is-up-10-in-a-week-while-vistra-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261224-pwqvjgp6"
       },
       {
-        "title": "Fastenal More Than Tripled Its Regular Dividend. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Now",
+        "title": "Should I Buy Constellation Energy Stock After Its Fall?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:00:38Z",
+        "url": "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24"
+      },
+      {
+        "title": "Vistra Just Gained 14% in a Week on Amazon\u2019s Nuclear Deal. Take Profits, or Buy More?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T12:17:27Z",
+        "url": "https://www.tikr.com/blog/vistra-just-gained-14-in-a-week-on-amazons-nuclear-deal-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261224-7268c45c"
+      }
+    ],
+    "AVGO": [
+      {
+        "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T22:36:22Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
+      },
+      {
+        "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+        "publisher": "Motley Fool",
+        "published": "2026-12-24T22:24:47Z",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+      },
+      {
+        "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+        "publisher": "Reuters",
+        "published": "2026-12-24T21:48:42Z",
+        "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html"
+      }
+    ],
+    "APP": [
+      {
+        "title": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
+        "publisher": "Zacks",
+        "published": "2026-12-24T21:45:04Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-outpaces-stock-market-214504153.html"
+      },
+      {
+        "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-24T17:11:25Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html"
+      },
+      {
+        "title": "Here\u2019s What Pulled Back AppLovin (APP) in Q3",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-24T16:40:01Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pulled-back-applovin-app-q3-164001876.html"
+      }
+    ],
+    "TMUS": [
+      {
+        "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
+        "publisher": "TIKR",
+        "published": "2026-12-24T20:36:27Z",
+        "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28"
+      },
+      {
+        "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T16:51:54Z",
+        "url": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875"
+      },
+      {
+        "title": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:25:24Z",
+        "url": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24"
+      }
+    ],
+    "ARM": [
+      {
+        "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T17:57:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html"
+      },
+      {
+        "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
         "publisher": "24/7 Wall St.",
-        "published": "2026-12-14T18:17:34Z",
-        "url": "https://247wallst.com/investing/2026/12/14/fastenal-more-than-tripled-its-regular-dividend-heres-what-1000-invested-10-years-ago-is-worth-now/"
+        "published": "2026-12-24T15:23:52Z",
+        "url": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/"
       },
       {
-        "title": "Fastenal Stock: Is FAST Outperforming the Industrials Sector?",
-        "publisher": "Barchart",
-        "published": "2026-12-14T13:42:16Z",
-        "url": "https://www.barchart.com/story/news/9273057/fastenal-stock-is-fast-outperforming-the-industrials-sector"
+        "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-24T13:41:43Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html"
+      }
+    ],
+    "ZS": [
+      {
+        "title": "What Zscaler (ZS) Holders Bought Into",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T09:12:06Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html"
+      },
+      {
+        "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T02:36:51Z",
+        "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/"
+      },
+      {
+        "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
+        "publisher": "Zacks",
+        "published": "2026-12-23T15:30:04Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-22-1-since-153004387.html"
+      }
+    ],
+    "ROST": [
+      {
+        "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:21:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html"
+      },
+      {
+        "title": "TJ Maxx, Ross and Dollar General All Pay Dividends but One Hasn\u2019t Raised Its Payout Since 2023",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T12:17:38Z",
+        "url": "https://247wallst.com/investing/2026/12/24/tj-maxx-ross-and-dollar-general-all-pay-dividends-but-one-hasnt-raised-its-payout-since-2023/"
+      },
+      {
+        "title": "3 U.S. Consumer Discretionary Stocks Screening Well As Inflation Cools",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-23T18:10:27Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-consumer-discretionary-stocks-181027556.html"
+      }
+    ],
+    "ADSK": [
+      {
+        "title": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T15:30:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-autodesk-adsk-down-12-153003340.html"
+      },
+      {
+        "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:14:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html"
+      },
+      {
+        "title": "The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T12:47:57Z",
+        "url": "https://247wallst.com/investing/2026/12/24/the-ai-boom-is-creating-a-bigger-opportunity-for-this-semiconductor-software-company/"
       }
     ],
     "WBD": [
@@ -3294,26 +3274,6 @@
         "url": "https://247wallst.com/investing/2026/12/19/disney-stock-can-avengers-doomsday-break-the-opening-weekend-record/"
       }
     ],
-    "KHC": [
-      {
-        "title": "Rethink Promotes 3 Creatives To Senior Management",
-        "publisher": "MediaPost",
-        "published": "2026-12-23T16:00:00Z",
-        "url": "https://www.mediapost.com/publications/article/420278/rethink-promotes-3-creatives-to-senior-management.html"
-      },
-      {
-        "title": "Retirees Chasing Kraft Heinz\u2019s 6.9% Yield Should Know the Stock Has Lost Half Its Value in 10 Years",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-22T17:47:20Z",
-        "url": "https://247wallst.com/investing/2026/12/22/retirees-chasing-kraft-heinzs-6-9-yield-should-know-the-stock-has-lost-half-its-value-in-10-years/"
-      },
-      {
-        "title": "Warren Buffett Is Gone and Berkshire Hathaway Is Crushing the S&P 500 \u2014 These 4 Dividend Stocks Are Must-Own Gems for 2027",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-22T16:32:12Z",
-        "url": "https://247wallst.com/investing/2026/12/22/warren-buffett-is-gone-and-berkshire-hathaway-is-crushing-the-sp-500-these-4-dividend-stocks-are-must-own-gems-for-2027/"
-      }
-    ],
     "EA": [
       {
         "title": "Billionaire George Soros\u2019 Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
@@ -3334,127 +3294,113 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/electronic-arts-ea-fully-valued-110906265.html"
       }
     ],
-    "MAR": [
-      {
-        "title": "Is Host Hotels & Resorts Stock Outperforming the S&P 500?",
-        "publisher": "Barchart",
-        "published": "2026-12-23T14:51:57Z",
-        "url": "https://www.barchart.com/story/news/9413191/is-host-hotels-resorts-stock-outperforming-the-s-p-500"
-      },
-      {
-        "title": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
-        "publisher": "Trefis",
-        "published": "2026-12-22T12:10:32Z",
-        "url": "https://www.trefis.com/stock/ccl/articles/636826/carnival-paid-57-more-for-fuel-and-its-stock-still-jumped-7-its-last-3-december-jumps-all/2026-12-21"
-      },
-      {
-        "title": "What Is Marriott International (MAR) Signaling With Its Cartagena And Chicago Deals?",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-21T15:08:26Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-international-mar-signaling-cartagena-150826136.html"
-      }
-    ],
     "CSCO": [
       {
-        "title": "Jim Cramer Calls Cisco a Must-Own as Its AI Forecast Climbs to $9 Billion",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T17:51:47Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-calls-cisco-must-175147675.html"
+        "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-24T14:39:53Z",
+        "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html"
       },
       {
-        "title": "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. Take Profits, or Buy More?",
-        "publisher": "TIKR",
-        "published": "2026-12-23T17:50:24Z",
-        "url": "https://www.tikr.com/blog/arista-networks-soars-19-in-a-week-on-jabils-ai-outlook-and-nvidias-rebound-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6hr7m933"
+        "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-24T11:00:00Z",
+        "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html"
       },
       {
-        "title": "Arista Stock Nears Its High as AI Networking Heads Toward $7 Billion",
-        "publisher": "GuruFocus.com",
-        "published": "2026-12-23T17:49:59Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/arista-stock-nears-high-ai-174959043.html"
+        "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts",
+        "publisher": "Zacks",
+        "published": "2026-12-24T21:45:04Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-rises-higher-214504806.html"
       }
     ],
     "PANW": [
       {
-        "title": "Palo Alto Networks (PANW) Gets 169% YTD Jump From Growing AI Threats",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T21:12:23Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-gets-211223628.html"
-      },
-      {
-        "title": "Is It Too Late To Buy The RSPT Tech ETF?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T20:30:03Z",
-        "url": "https://www.trefis.com/stock/rspt/articles/638118/is-it-too-late-to-buy-the-rspt-tech-etf/2026-12-23"
-      },
-      {
-        "title": "Palo Alto Networks (PANW), What Is Behind The Fresh Attention?",
+        "title": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
         "publisher": "Simply Wall St.",
-        "published": "2026-12-23T19:10:10Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-behind-191010548.html"
-      }
-    ],
-    "AVGO": [
-      {
-        "title": "Which cheap chip stocks are winning out",
-        "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T18:15:22Z",
-        "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+        "published": "2026-12-24T23:15:05Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html"
       },
       {
-        "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:35:27Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html"
+        "title": "Yorkville Ives Spots a $1 Trillion Opening for Palo Alto Networks",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-24T17:37:56Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-spots-1-trillion-173756003.html"
       },
       {
-        "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T23:10:10Z",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+        "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam \u2014 FTNT, PANW Scale New Peaks",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T17:33:07Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN"
       }
     ],
     "CHTR": [
+      {
+        "title": "Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
+        "publisher": "MT Newswires",
+        "published": "2026-12-24T16:34:09Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-charter-communications-seeks-163409689.html"
+      },
+      {
+        "title": "Could You Have Seen Charter Stock's Run Coming?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T13:00:10Z",
+        "url": "https://www.trefis.com/stock/chtr/articles/638269/could-you-have-seen-charter-stock-s-run-coming/2026-12-24"
+      },
       {
         "title": "Hasbro Was the S&P 500\u2019s Worst Stock Monday, Days Before Christmas",
         "publisher": "24/7 Wall St.",
         "published": "2026-12-22T16:57:43Z",
         "url": "https://247wallst.com/investing/2026/12/22/hasbro-was-the-sp-500s-worst-stock-monday-days-before-christmas/"
+      }
+    ],
+    "META": [
+      {
+        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-24T14:57:02Z",
+        "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
       },
       {
-        "title": "Why Did Charter Stock Jump?",
-        "publisher": "Trefis",
-        "published": "2026-12-21T20:20:07Z",
-        "url": "https://www.trefis.com/stock/chtr/articles/637318/why-did-charter-stock-jump/2026-12-21"
+        "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T21:02:44Z",
+        "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/"
       },
       {
-        "title": "Why Should Comcast Stock Holders Watch This One Number?",
-        "publisher": "Trefis",
-        "published": "2026-12-21T18:50:08Z",
-        "url": "https://www.trefis.com/stock/cmcsa/articles/636898/why-should-comcast-stock-holders-watch-this-one-number/2026-12-21"
+        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+        "publisher": "Reuters",
+        "published": "2026-12-24T18:26:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
       }
     ],
     "DDOG": [
       {
-        "title": "Is AI Product Growth Altering The Investment Case For Datadog Stock (DDOG)?",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-24T01:09:37Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-product-growth-altering-investment-010937674.html"
+        "title": "ServiceNow Lost Half Its Value, Not Its Customers",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:15:06Z",
+        "url": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24"
       },
       {
-        "title": "Is Datadog (DDOG) Still Cheap As It Joins The Russell Top 200?",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-23T22:10:16Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-still-cheap-joins-221016037.html"
+        "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T13:15:04Z",
+        "url": "https://247wallst.com/investing/2026/12/24/nebius-eyes-pre-tax-breakeven-by-2027-the-funding-shift-bulls-watch/"
       },
       {
-        "title": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T20:50:01Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/datadog-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/"
+        "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-24T02:36:51Z",
+        "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/"
       }
     ],
     "TEAM": [
+      {
+        "title": "ServiceNow Lost Half Its Value, Not Its Customers",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:15:06Z",
+        "url": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24"
+      },
       {
         "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
         "publisher": "24/7 Wall St.",
@@ -3466,12 +3412,6 @@
         "publisher": "24/7 Wall St.",
         "published": "2026-12-23T12:35:49Z",
         "url": "https://247wallst.com/investing/2026/12/23/servicenow-shed-50-in-2026-wells-fargo-says-it-will-double-in-price/"
-      },
-      {
-        "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesforce and ServiceNow",
-        "publisher": "TIKR",
-        "published": "2026-12-22T13:53:10Z",
-        "url": "https://www.tikr.com/blog/anthropic-is-working-to-replace-as-many-third-party-dependencies-as-it-can-says-its-ceo-thats-bad-news-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261222-x8967rw6"
       }
     ],
     "TTWO": [
@@ -3494,187 +3434,73 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002808.html"
       }
     ],
-    "ROST": [
-      {
-        "title": "3 U.S. Consumer Discretionary Stocks Screening Well As Inflation Cools",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-23T18:10:27Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-consumer-discretionary-stocks-181027556.html"
-      },
-      {
-        "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027",
-        "publisher": "Investing.com",
-        "published": "2026-12-22T18:01:42Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html"
-      },
-      {
-        "title": "Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?",
-        "publisher": "Zacks",
-        "published": "2026-12-22T15:44:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ross-stores-comps-rise-8-154400357.html"
-      }
-    ],
-    "LULU": [
-      {
-        "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-23T22:10:47Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-lululemon-athletica-lulu-getting-221047259.html"
-      },
-      {
-        "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins in 2027?",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T11:20:02Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/coca-cola-vs-lululemon-athletica-which-stock-is-a-better-buy-for-2027/"
-      },
-      {
-        "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T01:05:02Z",
-        "url": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/"
-      }
-    ],
     "ADBE": [
       {
-        "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T20:50:01Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/"
+        "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T18:09:11Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html"
       },
       {
-        "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T15:38:47Z",
-        "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/"
-      },
-      {
-        "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again",
-        "publisher": "Fortune",
-        "published": "2026-12-23T12:00:00Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/personal-ai-assistant-booked-thanksgiving-120000870.html"
-      }
-    ],
-    "ADSK": [
-      {
-        "title": "What Could Lift Autodesk Stock From Here?",
+        "title": "Is Salesforce Stock Still Worth Holding?",
         "publisher": "Trefis",
-        "published": "2026-12-23T14:30:05Z",
-        "url": "https://www.trefis.com/stock/adsk/articles/637937/what-could-lift-autodesk-stock-from-here/2026-12-23"
+        "published": "2026-12-24T16:50:12Z",
+        "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24"
       },
       {
-        "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T13:12:36Z",
-        "url": "https://www.trefis.com/stock/cdns/articles/637873/cadence-cdns-stock-down-14-overreaction-after-chip-bill/2026-12-23"
-      },
-      {
-        "title": "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
-        "publisher": "Investing.com",
-        "published": "2026-12-21T21:16:16Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-latest-launch-hits-autodesk-211616350.html"
-      }
-    ],
-    "ZS": [
-      {
-        "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
-        "publisher": "Zacks",
-        "published": "2026-12-23T15:30:04Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-22-1-since-153004387.html"
-      },
-      {
-        "title": "Is Cisco Stock Riskier Than Its Run Suggests?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T14:00:06Z",
-        "url": "https://www.trefis.com/stock/csco/articles/637924/is-cisco-stock-riskier-than-its-run-suggests/2026-12-23"
-      },
-      {
-        "title": "Zscaler, Inc. (ZS) is Attracting Investor Attention: Here is What You Should Know",
-        "publisher": "Zacks",
-        "published": "2026-12-23T13:00:04Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-inc-zs-attracting-investor-130004454.html"
-      }
-    ],
-    "MU": [
-      {
-        "title": "Which cheap chip stocks are winning out",
-        "publisher": "Yahoo Finance Video",
-        "published": "2026-12-23T18:15:22Z",
-        "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
-      },
-      {
-        "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
-        "publisher": "TheStreet",
-        "published": "2026-12-24T01:03:00Z",
-        "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks"
-      },
-      {
-        "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
-        "publisher": "Motley Fool",
-        "published": "2026-12-24T00:43:02Z",
-        "url": "https://www.fool.com/investing/2026/12/23/prediction-here-s-the-micron-stock-price-i-expect-at-the-end-of-2028/"
-      }
-    ],
-    "KDP": [
-      {
-        "title": "Coca-Cola Stock Prediction: A New All-Time High Is Within Reach",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T18:03:11Z",
-        "url": "https://247wallst.com/investing/2026/12/23/coca-cola-stock-prediction-a-new-all-time-high-is-within-reach/"
-      },
-      {
-        "title": "Why A Slice Of Coca-Cola Steadies A Tech Portfolio",
-        "publisher": "Trefis",
-        "published": "2026-12-23T13:40:04Z",
-        "url": "https://www.trefis.com/stock/ko/articles/637914/why-a-slice-of-coca-cola-steadies-a-tech-portfolio/2026-12-23"
-      },
-      {
-        "title": "Elliott Is Turning Up the Pressure on PepsiCo. Should You Buy PEP Stock Now?",
-        "publisher": "Barchart",
-        "published": "2026-12-22T15:35:54Z",
-        "url": "https://www.barchart.com/story/news/9396937/elliott-is-turning-up-the-pressure-on-pepsico-should-you-buy-pep-stock-now"
-      }
-    ],
-    "MSFT": [
-      {
-        "title": "ChatGPT faces backlash over a change to its $20 subscription",
-        "publisher": "TheStreet",
-        "published": "2026-12-23T22:47:00Z",
-        "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription"
-      },
-      {
-        "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T22:26:40Z",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
-      },
-      {
-        "title": "Microsoft CEO flags a costly new threat facing businesses",
-        "publisher": "TheStreet",
-        "published": "2026-12-23T22:17:00Z",
-        "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks"
+        "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
+        "publisher": "TIKR",
+        "published": "2026-12-24T12:24:16Z",
+        "url": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c"
       }
     ],
     "WDAY": [
+      {
+        "title": "Is Salesforce Stock Still Worth Holding?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:50:12Z",
+        "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24"
+      },
+      {
+        "title": "Why Is Workday (WDAY) Down 9.8% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T15:30:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-workday-wday-down-9-153007270.html"
+      },
       {
         "title": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price",
         "publisher": "24/7 Wall St.",
         "published": "2026-12-23T12:35:49Z",
         "url": "https://247wallst.com/investing/2026/12/23/servicenow-shed-50-in-2026-wells-fargo-says-it-will-double-in-price/"
-      },
+      }
+    ],
+    "CRWD": [
       {
-        "title": "Can ServiceNow (NOW) Stock Rally 40% From Here?",
+        "title": "How Rare Is BlackBerry's Record Operating Margin?",
         "publisher": "Trefis",
-        "published": "2026-12-22T11:40:31Z",
-        "url": "https://www.trefis.com/stock/now/articles/637464/can-servicenow-now-stock-rally-40-from-here/2026-12-22"
+        "published": "2026-12-24T15:25:04Z",
+        "url": "https://www.trefis.com/stock/bb/articles/638299/how-rare-is-blackberry-s-record-operating-margin/2026-12-24"
       },
       {
-        "title": "Is Workday Stock Underperforming the S&P 500?",
-        "publisher": "Barchart",
-        "published": "2026-12-21T13:07:04Z",
-        "url": "https://www.barchart.com/story/news/9378312/is-workday-stock-underperforming-the-s-p-500"
+        "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T09:17:50Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x"
+      },
+      {
+        "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+        "publisher": "Zacks",
+        "published": "2026-12-24T05:18:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-051800818.html"
       }
     ],
     "IDXX": [
+      {
+        "title": "Charles River Stock Up 73.6% in a Year: What's Behind the Rally?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T11:08:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-stock-73-6-110800018.html"
+      },
       {
         "title": "Shopify and 2 other high-beta stocks with Santa rally potential",
         "publisher": "Investing.com",
@@ -3686,12 +3512,6 @@
         "publisher": "Zacks",
         "published": "2026-12-18T12:52:00Z",
         "url": "https://finance.yahoo.com/healthcare/articles/3-medical-instrument-stocks-2027-125200814.html"
-      },
-      {
-        "title": "Bruker Climbs 30.2% in a Year: What's Fueling the Stock?",
-        "publisher": "Zacks",
-        "published": "2026-12-17T15:10:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bruker-climbs-30-2-whats-151000379.html"
       }
     ],
     "REGN": [
@@ -3716,42 +3536,22 @@
     ],
     "CDW": [
       {
+        "title": "Is Buying CDW Stock At A High A Mistake?",
+        "publisher": "Trefis",
+        "published": "2026-12-24T15:15:32Z",
+        "url": "https://www.trefis.com/stock/cdw/articles/638303/is-buying-cdw-stock-at-a-high-a-mistake-2/2026-12-24"
+      },
+      {
+        "title": "Will AI Leadership Shake Up Change CDW (CDW) Stock Narrative",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T08:09:54Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-leadership-shake-change-cdw-080954783.html"
+      },
+      {
         "title": "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?",
         "publisher": "Zacks",
         "published": "2026-12-23T14:04:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cdws-gross-margin-pressure-services-140400208.html"
-      },
-      {
-        "title": "Is CDW Corporation Stock Outperforming the Nasdaq?",
-        "publisher": "Barchart",
-        "published": "2026-12-14T17:05:39Z",
-        "url": "https://www.barchart.com/story/news/9276188/is-cdw-corporation-stock-outperforming-the-nasdaq"
-      },
-      {
-        "title": "Schools and Businesses Buy Tech Through CDW\u2014Has It Run Too Far?",
-        "publisher": "Investing.com",
-        "published": "2026-12-09T08:51:55Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html"
-      }
-    ],
-    "ROP": [
-      {
-        "title": "Do You Really Understand GE Vernova Stock's Risk?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T15:20:06Z",
-        "url": "https://www.trefis.com/stock/gev/articles/637949/do-you-really-understand-ge-vernova-stock-s-risk/2026-12-23"
-      },
-      {
-        "title": "Strength in Technology Enabled Products Drives Roper: Can It Sustain?",
-        "publisher": "Zacks",
-        "published": "2026-12-22T14:37:00Z",
-        "url": "https://finance.yahoo.com/technology/articles/strength-technology-enabled-products-drives-143700647.html"
-      },
-      {
-        "title": "Bending Spoons\u2019 Price Assumes \u201c60% of Today\u2019s Value\u201d Comes From Future Deals, Podcast Says. Can Its Deal Machine Keep Up?",
-        "publisher": "TIKR",
-        "published": "2026-12-18T19:16:23Z",
-        "url": "https://www.tikr.com/blog/bending-spoons-price-assumes-60-of-todays-value-comes-from-future-deals-podcast-says-can-its-deal-machine-keep-up?ref=yahoofinance&tlnk=yf-261218-gjv4j42j"
       }
     ],
     "VRSK": [
@@ -3774,47 +3574,73 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-consider-business-information-135100157.html"
       }
     ],
-    "INTC": [
+    "ABNB": [
       {
-        "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-23T23:21:20Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html"
+        "title": "Opinion: Booking\u2019s Selloff Is \u201cMostly Over AI Fears Which Are Unfounded.\u201d Time to Buy?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T13:38:29Z",
+        "url": "https://www.tikr.com/blog/opinion-bookings-selloff-is-mostly-over-ai-fears-which-are-unfounded-time-to-buy?ref=yahoofinance&tlnk=yf-261224-4wp6q77r"
       },
       {
-        "title": "Is Too Much Of Your Money In Intel Stock?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T20:00:06Z",
-        "url": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23"
+        "title": "Breakfast News: 4 Stocks That Surprised Us in 2026",
+        "publisher": "Motley Fool",
+        "published": "2026-12-24T11:35:02Z",
+        "url": "https://www.fool.com/investing/breakfast-news/2026/12/24/breakfast-news/"
       },
       {
-        "title": "Why Did Marvell Stock Fall On Tuesday?",
-        "publisher": "Trefis",
-        "published": "2026-12-23T18:10:04Z",
-        "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23"
+        "title": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-23T19:20:02Z",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/23/airbnb-vs-five-below-which-stock-is-a-better-buy-for-2027/"
       }
     ],
-    "CRWD": [
+    "INTC": [
       {
-        "title": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-23T18:32:49Z",
-        "url": "https://247wallst.com/investing/2026/12/23/xerox-stock-is-up-127-in-4-days-as-ai-hackers-make-paper-cool-again/"
+        "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+        "publisher": "Stocktwits",
+        "published": "2026-12-24T22:36:22Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
       },
       {
-        "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
-        "publisher": "Yahoo Finance",
-        "published": "2026-12-23T17:30:41Z",
-        "url": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html"
+        "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-24T19:17:48Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html"
       },
       {
-        "title": "This Magnificent Cybersecurity Stock Might Be a Better Value Than CrowdStrike and Palo Alto Networks Heading Into 2027",
-        "publisher": "Motley Fool",
-        "published": "2026-12-23T16:25:02Z",
-        "url": "https://www.fool.com/investing/2026/12/23/this-magnificent-cybersecurity-stock-better-value-crowdstrike-palo-alto-networks-heading-into-2027/"
+        "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
+        "publisher": "Trefis",
+        "published": "2026-12-24T16:40:05Z",
+        "url": "https://www.trefis.com/stock/ionq/articles/638444/don-t-buy-ionq-stock-just-because-it-looks-cheap/2026-12-24"
+      }
+    ],
+    "TXN": [
+      {
+        "title": "Wall Street Analysts See Texas Instruments (TXN) as a Buy: Should You Invest?",
+        "publisher": "Zacks",
+        "published": "2026-12-24T13:30:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-texas-133003316.html"
+      },
+      {
+        "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
+        "publisher": "Barchart",
+        "published": "2026-12-24T12:44:33Z",
+        "url": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027"
+      },
+      {
+        "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+        "publisher": "Zacks",
+        "published": "2026-12-24T05:18:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-051800818.html"
       }
     ],
     "TTD": [
+      {
+        "title": "The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T12:23:08Z",
+        "url": "https://www.tikr.com/blog/the-trade-desk-lost-59-in-2026-while-amazon-gained-20-5-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261224-f4vxc83h"
+      },
       {
         "title": "The 3 Best Comeback Stocks to Buy for 2027",
         "publisher": "Motley Fool",
@@ -3826,72 +3652,66 @@
         "publisher": "TIKR",
         "published": "2026-12-23T03:41:45Z",
         "url": "https://www.tikr.com/blog/applovin-just-gained-15-in-a-week-after-its-criteo-bid-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-mq6vvf6p"
-      },
-      {
-        "title": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns for Investors Who Buy in Today",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-21T13:36:51Z",
-        "url": "https://247wallst.com/investing/2026/12/21/applovin-suffered-a-29-downturn-in-2026-two-wall-street-analysts-predict-22-returns-for-investors-who-buy-in-today/"
       }
     ],
     "INTU": [
+      {
+        "title": "Intuit (INTU) Stock Could Trade At A Discount After The Mailchimp Sale",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T14:08:57Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-intu-stock-could-trade-140857145.html"
+      },
+      {
+        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-24T13:00:00Z",
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+      },
       {
         "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
         "publisher": "Yahoo Finance",
         "published": "2026-12-23T17:30:41Z",
         "url": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html"
-      },
-      {
-        "title": "What Is The One Risk Every Intuit Investor Should Know?",
-        "publisher": "Trefis",
-        "published": "2026-12-22T16:50:31Z",
-        "url": "https://www.trefis.com/stock/intu/articles/637515/what-is-the-one-risk-every-intuit-investor-should-know/2026-12-22"
-      },
-      {
-        "title": "Upstart Just Gained 15% in a Week but Is Still Down 58% in 2026. Did It Just Mark the Bottom?",
-        "publisher": "TIKR",
-        "published": "2026-12-22T11:45:42Z",
-        "url": "https://www.tikr.com/blog/upstart-just-gained-15-in-a-week-but-is-still-down-58-in-2026-did-it-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261222-jqv82r2m"
       }
     ],
     "BKNG": [
+      {
+        "title": "Booking Holdings (BKNG) Outpaces Stock Market Gains: What You Should Know",
+        "publisher": "Zacks",
+        "published": "2026-12-24T22:00:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-outpaces-stock-220003371.html"
+      },
+      {
+        "title": "Opinion: Booking\u2019s Selloff Is \u201cMostly Over AI Fears Which Are Unfounded.\u201d Time to Buy?",
+        "publisher": "TIKR",
+        "published": "2026-12-24T13:38:29Z",
+        "url": "https://www.tikr.com/blog/opinion-bookings-selloff-is-mostly-over-ai-fears-which-are-unfounded-time-to-buy?ref=yahoofinance&tlnk=yf-261224-4wp6q77r"
+      },
       {
         "title": "Booking vs. Coupang: Which Consumer Platform Is Seeing the Better Revenue Trend?",
         "publisher": "Motley Fool",
         "published": "2026-12-22T19:45:01Z",
         "url": "https://www.fool.com/coverage/charts/2026/12/22/booking-vs-coupang-which-consumer-platform-is-seeing-the-better-revenue-trend/"
-      },
-      {
-        "title": "Is Booking Holdings Stock's Drop A Chance To Buy?",
-        "publisher": "Trefis",
-        "published": "2026-12-21T19:20:04Z",
-        "url": "https://www.trefis.com/stock/bkng/articles/637091/is-booking-holdings-stock-s-drop-a-chance-to-buy/2026-12-21"
-      },
-      {
-        "title": "Booking Holdings Stock Is Having Its Worst Year Since 2008. Buy the Dip?",
-        "publisher": "24/7 Wall St.",
-        "published": "2026-12-21T16:12:19Z",
-        "url": "https://247wallst.com/investing/2026/12/21/booking-holdings-stock-is-having-its-worst-year-since-2008-buy-the-dip/"
       }
     ],
     "CTSH": [
+      {
+        "title": "Cognizant Technology Solutions Corp. (CTSH) Rallied as AI Enthusiasm Broadens to IT Services",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-24T14:55:07Z",
+        "url": "https://finance.yahoo.com/technology/articles/cognizant-technology-solutions-corp-ctsh-145507641.html"
+      },
+      {
+        "title": "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-24T10:10:46Z",
+        "url": "https://finance.yahoo.com/technology/articles/accenture-stock-other-services-names-101046809.html"
+      },
       {
         "title": "The Open Question Under Accenture's Stock Price",
         "publisher": "Trefis",
         "published": "2026-12-22T23:14:37Z",
         "url": "https://www.trefis.com/stock/acn/articles/637562/the-open-question-under-accenture-s-stock-price/2026-12-22"
-      },
-      {
-        "title": "Cognizant Technology Solutions (CTSH) Detracted Amid AI Transition Scrutiny",
-        "publisher": "Insider Monkey",
-        "published": "2026-12-22T18:10:26Z",
-        "url": "https://finance.yahoo.com/technology/articles/cognizant-technology-solutions-ctsh-detracted-181026544.html"
-      },
-      {
-        "title": "Palo Alto Networks (PANW) Integrated Prisma AIRS Into A Major AI Services Platform",
-        "publisher": "Simply Wall St.",
-        "published": "2026-12-22T16:09:59Z",
-        "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-integrated-160959166.html"
       }
     ]
   }
